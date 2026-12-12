@@ -93,12 +93,27 @@ If you'd rather host your own vector basemap—avoiding third-party API limits, 
 
 To build your own vector tiles from custom GeoJSON or spatial layers, you could use [tippecanoe](https://github.com/felt/tippecanoe):
 
+First, check the source data's coordinate reference system, licence, and permitted use. Tippecanoe expects GeoJSON coordinates in WGS84 longitude and latitude. For other formats, use GDAL to convert and reproject them; check the transformation and accuracy needed for your data, especially when converting from British National Grid.
+
 {% include code_snippet.html
   title="Generate PMTiles archive"
   description="Convert GeoJSON into a PMTiles archive up to zoom 14. Dense tiles may omit features; adjust the zoom and options for your data."
   lang="bash"
   code="tippecanoe -o parcels.pmtiles -z14 --drop-densest-as-needed input.geojson"
 %}
+
+For static hosting, Tippecanoe can instead write a new directory of XYZ tiles:
+
+{% include code_snippet.html
+  title="Generate a directory of vector tiles"
+  description="Create a parcels layer from WGS84 GeoJSON; choose zoom levels and feature-dropping options for your data."
+  lang="bash"
+  code="tippecanoe -e tiles -l parcels -z14 --drop-densest-as-needed input.geojson"
+%}
+
+Publish the directory to static hosting and configure a vector source using a URL such as `https://example.com/tiles/{z}/{x}/{y}.pbf` and the `parcels` source layer in your map style. Check the output at different zoom levels: feature dropping and geometry simplification can change what appears. These tiles are for display, not a substitute for the complete source data.
+
+For cross-origin access, configure CORS. Directory tiles are compressed by default; ensure the host serves compressed files with `Content-Encoding: gzip`. For PMTiles, use a compatible client and a host that supports HTTP range requests and appropriate CORS. An MBTiles file needs a compatible tile server or conversion before a browser can request individual tiles. Rebuild and republish static tiles when the data changes; frequently changing data may be better served dynamically.
 
 ## Quick startup code example: minimal MapLibre map
 

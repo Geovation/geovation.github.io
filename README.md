@@ -19,11 +19,12 @@ The developer and data portal created by the [Geovation](https://geovation.uk/) 
   - `basemaps/` — Practical guide to vector vs raster basemaps and hosting OS Open Zoomstack with catalyst-open-zoomstack.
   - `os-ngd-apis/` — OS NGD API query patterns and Murray's Catalyst wrappers.
   - `ons-geography/` — UK statistical boundaries, postcode lookups, and proxy APIs.
-  - `gb-name-index/` — GB name index tool and client-side JavaScript library.
+  - `gb-names/` — Guide to the GB name index tool and client-side JavaScript library.
   - `desktop-gis/` — QGIS quickstart and GDAL/OGR conversion one-liners.
   - `patterns/` — Example workflows for prototypes and proofs of concept with Mermaid diagrams.
   - `glossary/` — Plain-English startup definitions for geospatial acronyms, coordinates, and property terms.
   - `code-examples/` — Direct links to individual Python labs in Geovation/code_examples_labs, without copying their code.
+  - `testing-your-idea/` — Customer discovery, value propositions, and small experiments for startup founders.
 
 ## Brand and style guidelines
 
@@ -156,7 +157,7 @@ curl -fsSG 'https://api.os.uk/search/places/v1/postcode' \
 ### Progressive enhancement
 
 - Catalist pages are synced from another repository. `assets/js/catalist.js` recognises metadata labels and groups each dataset heading, description, and metadata into a `.catalist-entry` card. Style these hooks locally rather than editing synced Markdown; the original content and anchors remain usable without JavaScript.
-- The GB name index page includes a small live search. `assets/js/place-search.js` loads the project's published browser client when a search is entered, shows up to five results, and reports empty/error states. No API keys or application backend are needed for the demo. Keep data attribution visible and review it when the source-data edition changes. The full harness link remains available without JavaScript.
+- The GB Names guide includes a small live search. `assets/js/place-search.js` loads the project's published browser client when a search is entered, shows up to five results, and reports empty/error states. No API keys or application backend are needed for the demo. Keep data attribution visible and review it when the source-data edition changes. The full harness link remains available without JavaScript.
 - The Code examples page links to each lab on the upstream default branch (`master`). Update the index when scripts are added, renamed, or removed upstream; do not copy the scripts into this site.
 - `assets/js/accessibility.js` makes overflowing code blocks, diagrams, and tables keyboard-focusable and updates them as the layout resizes. It preserves author-supplied tab order.
 - `assets/js/diagram-lightbox.js` adds a fullscreen view after Mermaid diagrams render. The original diagram remains available if JavaScript or the dialog feature is unavailable.

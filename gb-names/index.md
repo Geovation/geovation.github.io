@@ -1,5 +1,5 @@
 ---
-title: GB name index
+title: GB Names
 summary: "Try live place-name search and use the lightweight client-side JavaScript library."
 parent: Tools and guides
 nav_order: 4
@@ -7,7 +7,7 @@ has_children: false
 published: true
 ---
 
-# GB name index
+# GB Names
 
 **GB name index** combines Ordnance Survey [OS Open Names](https://www.ordnancesurvey.co.uk/products/os-open-names) and [Overture Maps Places](https://overturemaps.org/) into one searchable index of place names across Great Britain.
 

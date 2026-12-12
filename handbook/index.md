@@ -36,6 +36,8 @@ Practical technical guidance for founders: finding and using data, choosing your
 
 For tech clinics, collaborative projects, and what to expect when sharing your ideas with us, see [working with the tech team]({{ site.baseurl }}/tech-team/).
 
+Before building, use [testing your startup idea]({{ site.baseurl }}/testing-your-idea/) to identify a customer need, challenge assumptions, and choose a focused experiment.
+
 ## 2. Core data access
 
 ### Ellipsis Drive
@@ -62,6 +64,16 @@ Used for data discovery and testing sample areas under developer licences:
 1. **Basemap**: Default to vector tiles for web apps. See our [basemaps guide]({{ site.baseurl }}/basemaps/).
 2. **Database**: Consider PostgreSQL and PostGIS if they suit your team's skills and needs. Store data in British National Grid (`EPSG:27700`) in metres for UK area and distance calculations, or WGS84 (`EPSG:4326`) and Web Mercator (`EPSG:3857`) for web maps.
 3. **Cloud credits**: Chat with us about AWS Activate and Microsoft for Startups partner perks.
+
+### Own your essential accounts
+
+Set up the accounts your business needs, and make sure the business retains access when a contractor or team member leaves:
+
+- **Source code and hosting**: Keep repositories, cloud services, and billing under accounts your organisation controls. Invite collaborators with only the access they need and review access regularly.
+- **Domain and communications**: Keep control of your domain registrar, DNS, and business email; record renewal dates and recovery contacts.
+- **Access and recovery**: Use multi-factor authentication and a shared password manager. Keep recovery methods accessible to trusted owners, without sharing individual logins.
+- **Data and operations**: Know where your data lives, who can access it, and how to restore a backup. Check expected hosting costs, usage limits, and data licences before launch.
+- **Handover**: Document how to deploy, recover, and maintain the service, and agree how code, accounts, and data will be handed over when working with suppliers.
 
 ## 4. Architecture and stack choices
 
