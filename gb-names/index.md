@@ -50,7 +50,7 @@ Install a versioned client package directly from GitHub:
   title="Install via npm"
   description="Install the client library from the Geovation GitHub repository tag."
   lang="bash"
-  code="npm install @geovation/gb-name-index@github:Geovation/gb-name-index#v1.0.1"
+  code="npm install @geovation/gb-name-index@github:Geovation/gb-name-index#v1.1.0"
 %}
 
 ## JavaScript example: prefix place search
