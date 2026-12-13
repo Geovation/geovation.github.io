@@ -9,12 +9,7 @@ published: true
 
 # Choosing a basemap
 
-Your basemap gives a context to everything you plot on top of it. Picking between vector and raster tiles early on will save you refactoring headaches down the road.
-
-<figure class="editorial-figure">
-  <img src="https://geovation.uk/wp-content/smush-webp/2023/05/Richard-1024x1024.png.webp" alt="Three-dimensional map of buildings and property boundaries, with one property highlighted in gold." loading="lazy">
-  <figcaption>A Geovation Tech Team map made with QGIS and Ordnance Survey data. <a href="https://geovation.uk/insights/mays-map-of-the-month/">See May's maps of the month</a>.</figcaption>
-</figure>
+Your basemap gives a context to the data you plot on top of it. Picking between vector and raster tiles early on will save you headaches down the road.
 
 ## Vector tiles vs raster tiles
 
@@ -28,9 +23,9 @@ Your basemap gives a context to everything you plot on top of it. Picking betwee
 
 {: .note }
 
-> **Our advice:** Default to **vector tiles**. They let you customise your background so your own data takes centre stage.
+> **Our advice:** Default to **vector tiles**. They let you customise your background so your data takes centre stage.
 
-## Your technology options
+## Some technology options
 
 ### OS Maps API (Ordnance Survey)
 
@@ -58,76 +53,76 @@ Your basemap gives a context to everything you plot on top of it. Picking betwee
 - Pair with OpenMapTiles, Protomaps, or open tile endpoints.
 - No vendor lock-in, zero tracking, Mapbox style spec compatible. [maplibre.org](https://maplibre.org/).
 
-For source layers to overlay or turn into your own tiles, [Overture Maps](https://overturemaps.org/) provides open buildings, places, and transportation data. Check the theme-specific licences and attribution before combining sources.
+Many existing open data tile services are built from OpenStreetMap data. For source layers to overlay or turn into your own tiles, [Overture Maps](https://overturemaps.org/) provides open buildings, places, and transportation data. Check the theme-specific licences and attribution before combining sources.
 
 ### Mapbox
 
 - Commercial mapping with the Mapbox Studio editor.
 - Generous free tier for prototypes, but pricing scales on monthly active users (MAUs).
-- Reliable and easy to use
+- Easy to use
 
 ### Leaflet
 
-- Lightweight (40KB) 2D library for raster tiles with community plugins for vector tiles. Great for prototypes and very quick to get started.
+- Lightweight 2D library for raster tiles with community plugins for vector tiles. Great for prototypes and very quick to get started.
 
 ## Self-hosting OS Open Zoomstack
 
-If you'd rather host your own vector basemap—avoiding third-party API limits, external dependencies, or tile fees, you can self-host Ordnance Survey's open basemap with guidance at our [catalyst-open-zoomstack](https://github.com/Geovation/catalyst-open-zoomstack) tool:
+If you'd rather host your own vector basemap, while avoiding third-party API limits, external dependencies, or tile fees, you can self-host Ordnance Survey's open basemap with guidance from our [catalyst-open-zoomstack](https://github.com/Geovation/catalyst-open-zoomstack) repository:
 
 {% include repo_card.html
   repo="Geovation/catalyst-open-zoomstack"
   title="catalyst-open-zoomstack"
   tag="Shell & Python"
   description="Process nationwide OS Open Zoomstack Mapbox Tiles (.mbtiles) into static vector tiles or a single serverless PMTiles archive."
-  details="Hosting: consider object storage such as Amazon S3 or Azure Blob Storage; assess capacity, availability, and costs for your use."
+  details="Hosting: consider object storage such as Amazon S3 or Azure Blob Storage. Be conscious of underlying storage and data transfer costs based upon your usage."
 %}
 
-### How to host Open Zoomstack
+### Hosting Open Zoomstack
 
 1. **Download Open Zoomstack**: Get the nationwide `.mbtiles` package free under the Open Government Licence (OGL) from the [OS Data Hub Downloads API](https://osdatahub.os.uk/downloads/open/OpenZoomstack).
-2. **Convert tiles**: Clone [catalyst-open-zoomstack](https://github.com/Geovation/catalyst-open-zoomstack) and run the conversion script to generate either static XYZ vector tile folders or a single `.pmtiles` archive.
+2. **Convert tiles**: Use command line tools to either generate static XYZ vector tile folders or a single `.pmtiles` archive.
 3. **Deploy to object storage**: Upload the tile files to Amazon S3, Azure Blob Storage, Cloudflare R2 with CORS headers enabled.
-4. **Render with MapLibre**: Point your MapLibre GL style directly at your storage endpoint or use the client-side PMTiles plugin. Costs and operational needs depend on your traffic and hosting setup.
+4. **Render with MapLibre**: Point your MapLibre GL style directly at your storage endpoint or use the client-side PMTiles plugin.
 
-## Generating custom vector tiles
+## Generating vector tiles
 
-To build your own vector tiles from custom GeoJSON or spatial layers, you could use [tippecanoe](https://github.com/felt/tippecanoe):
+To build your own vector tiles from custom GeoJSON or spatial layers, you could use [tippecanoe](https://github.com/felt/tippecanoe).
 
 First, check the source data's coordinate reference system, licence, and permitted use. Tippecanoe expects GeoJSON coordinates in WGS84 longitude and latitude. For other formats, use GDAL to convert and reproject them; check the transformation and accuracy needed for your data, especially when converting from British National Grid.
 
 {% include code_snippet.html
   title="Generate PMTiles archive"
-  description="Convert GeoJSON into a PMTiles archive up to zoom 14. Dense tiles may omit features; adjust the zoom and options for your data."
+  description="Convert GeoJSON into a PMTiles archive up to zoom 14. Adjust the zoom and options for your data."
   lang="bash"
   code="tippecanoe -o parcels.pmtiles -z14 --drop-densest-as-needed input.geojson"
 %}
 
-For static hosting, Tippecanoe can instead write a new directory of XYZ tiles:
+For static hosting, Tippecanoe can write a new directory of XYZ tiles:
 
 {% include code_snippet.html
   title="Generate a directory of vector tiles"
-  description="Create a parcels layer from WGS84 GeoJSON; choose zoom levels and feature-dropping options for your data."
+  description="Create a parcels layer from WGS84 GeoJSON"
   lang="bash"
   code="tippecanoe -e tiles -l parcels -z14 --drop-densest-as-needed input.geojson"
 %}
 
-Publish the directory to static hosting and configure a vector source using a URL such as `https://example.com/tiles/{z}/{x}/{y}.pbf` and the `parcels` source layer in your map style. Check the output at different zoom levels: feature dropping and geometry simplification can change what appears. These tiles are for display, not a substitute for the complete source data.
+Publish the directory to static hosting and configure a vector source using a URL such as `https://example.com/tiles/{z}/{x}/{y}.pbf` and the `parcels` source layer in your map style. Check the output at different zoom levels: feature dropping and geometry simplification can change what appears. Tiles are best suited for display and may not be a substitute for the complete source data.
 
-For cross-origin access, configure CORS. Directory tiles are compressed by default; ensure the host serves compressed files with `Content-Encoding: gzip`. For PMTiles, use a compatible client and a host that supports HTTP range requests and appropriate CORS. An MBTiles file needs a compatible tile server or conversion before a browser can request individual tiles. Rebuild and republish static tiles when the data changes; frequently changing data may be better served dynamically.
+Directory tiles are compressed by default; ensure the host serves compressed files with `Content-Encoding: gzip`. For PMTiles, use a compatible client and a host that supports HTTP range requests. An MBTiles file needs a compatible tile server or conversion before a browser can request individual tiles. Rebuild and republish static tiles when the data changes; frequently changing data may be better served dynamically such as directly from a database.
 
-## Quick startup code example: minimal MapLibre map
+## Quick startup code example: a minimal web map
 
-Install `maplibre-gl` in a JavaScript project with a bundler, and add an element with `id="map"` and an explicit height to your page. This example uses MapLibre's public demo style; see the [OS MapLibre guide](https://docs.os.uk/os-apis/accessing-os-apis/os-ngd-api-tiles/getting-started/libraries/maplibre-gl-js) for OS NGD tiles.
+Install `maplibre-gl` in a JavaScript project and add an element with `id="map"` and an explicit height to your page. This example uses MapLibre's public demo style; see the [OS MapLibre guide](https://docs.os.uk/os-apis/accessing-os-apis/os-ngd-api-tiles/getting-started/libraries/maplibre-gl-js) for OS NGD tiles.
 
 {% capture maplibre_js %}
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 
 new maplibregl.Map({
-  container: "map",
-  style: "https://demotiles.maplibre.org/style.json",
-  center: [-0.0984, 51.5246],
-  zoom: 14,
+container: "map",
+style: "https://demotiles.maplibre.org/style.json",
+center: [-0.0984, 51.5246],
+zoom: 14,
 });
 {% endcapture %}
 {% include code_snippet.html
@@ -154,3 +149,8 @@ new maplibregl.Map({
 %}
 
 - Catalist listing of basemaps data: [Catalist: Basemaps & Terrain]({{ site.baseurl }}/catalist/Basemaps%20&%20Terrain.html)
+
+<figure class="editorial-figure">
+  <img src="https://geovation.uk/wp-content/smush-webp/2023/05/Richard-1024x1024.png.webp" alt="Three-dimensional map of buildings and property boundaries, with one property highlighted in gold." loading="lazy">
+  <figcaption>A Geovation Tech Team map made with QGIS and Ordnance Survey data. <a href="https://geovation.uk/insights/mays-map-of-the-month/">See May's maps of the month</a>.</figcaption>
+</figure>

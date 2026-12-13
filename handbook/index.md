@@ -8,7 +8,7 @@ published: true
 
 # Startup tech handbook
 
-Practical technical guidance for founders: finding and using data, choosing your foundations, and building and maintaining your product.
+Practical guidance for founders: finding and using data, choosing your foundations, and building and maintaining your product.
 
 {: .note }
 
@@ -16,27 +16,34 @@ Practical technical guidance for founders: finding and using data, choosing your
 
 ## Key links
 
-| Resource                  | Purpose                                           | Link                                                                                                             |
-| :------------------------ | :------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------- |
-| **Tech clinics**          | 30-min 1:1 with Geovation developers              | [Book a clinic](https://outlook.office.com/book/TechClinics@OrdnanceSurvey.onmicrosoft.com/?ismsaljsauthenabled) |
-| **Ellipsis Drive**        | Sample OS data & HMLR boundary parcels            | [Ellipsis Drive](https://ellipsis-drive.com/)                                                                    |
-| **OS Data Hub**           | Portal for OS open and premium data APIs          | [osdatahub.os.uk](https://osdatahub.os.uk/)                                                                      |
-| **OS documentation**      | Official technical documentation                  | [docs.os.uk/welcome](https://docs.os.uk/welcome)                                                                 |
-| **OS NGD**                | National Geographic Database specifications       | [docs.os.uk/osngd](https://docs.os.uk/osngd)                                                                     |
-| **OS NGD data viewer**    | Map viewer for NGD layers & schemas               | [ArcGIS NGD viewer](https://experience.arcgis.com/experience/88055eb5644e4d7aac88479c3f3e0a42/)                  |
-| **More than maps**        | Projections, coordinate systems, address matching | [docs.os.uk/more-than-maps](https://docs.os.uk/more-than-maps)                                                   |
-| **HM Land Registry**      | Land Registry data portal (open and paid data)    | [use-land-property-data.service.gov.uk](https://use-land-property-data.service.gov.uk/)                          |
-| **Earth Observation Hub** | Satellite imagery and APIs (NERC & SAC)           | [eodatahub.org.uk](https://eodatahub.org.uk/)                                                                    |
-| **National Data Library** | Government data portal including Defra registers  | [data.gov.uk](https://www.data.gov.uk/)                                                                          |
-| **Code examples labs**    | Sample scripts for OS NGD and spatial APIs        | [Geovation GitHub](https://github.com/Geovation/code_examples_labs)                                              |
-| **Catalist**              | Directory of 100+ geospatial & property datasets  | [Catalist directory]({{ site.baseurl }}/catalist/)                                                               |
-| **Startup glossary**      | Plain-English geospatial & property definitions   | [Startup glossary]({{ site.baseurl }}/glossary/)                                                                 |
+| Resource                  | Purpose                                          | Link                                                                                                             |
+| :------------------------ | :----------------------------------------------- | :--------------------------------------------------------------------------------------------------------------- |
+| **Tech clinics**          | 30-min 1:1 with Geovation developers             | [Book a clinic](https://outlook.office.com/book/TechClinics@OrdnanceSurvey.onmicrosoft.com/?ismsaljsauthenabled) |
+| **Ellipsis Drive**        | Sample OS data & HMLR boundary parcels           | [Ellipsis Drive](https://ellipsis-drive.com/)                                                                    |
+| **OS Data Hub**           | Portal for OS open and premium data APIs         | [osdatahub.os.uk](https://osdatahub.os.uk/)                                                                      |
+| **OS documentation**      | Official technical documentation                 | [docs.os.uk/welcome](https://docs.os.uk/welcome)                                                                 |
+| **OS NGD**                | National Geographic Database specifications      | [docs.os.uk/osngd](https://docs.os.uk/osngd)                                                                     |
+| **OS NGD data viewer**    | Map viewer for NGD layers & schemas              | [ArcGIS NGD viewer](https://experience.arcgis.com/experience/88055eb5644e4d7aac88479c3f3e0a42/)                  |
+| **More than maps**        | Essential geospatial tech and data guides        | [docs.os.uk/more-than-maps](https://docs.os.uk/more-than-maps)                                                   |
+| **HM Land Registry**      | Land Registry data portal                        | [use-land-property-data.service.gov.uk](https://use-land-property-data.service.gov.uk/)                          |
+| **Earth Observation Hub** | Satellite imagery and APIs (NERC & SAC)          | [eodatahub.org.uk](https://eodatahub.org.uk/)                                                                    |
+| **National Data Library** | Government data portal including Defra registers | [data.gov.uk](https://www.data.gov.uk/)                                                                          |
+| **Code examples labs**    | Sample scripts for OS NGD and spatial APIs       | [Geovation GitHub](https://github.com/Geovation/code_examples_labs)                                              |
+| **Catalist**              | Directory of 100+ geospatial & property datasets | [Catalist directory]({{ site.baseurl }}/catalist/)                                                               |
+| **Startup glossary**      | Plain-English geospatial & property definitions  | [Startup glossary]({{ site.baseurl }}/glossary/)                                                                 |
 
 ## 1. Working with the tech team
 
 For tech clinics, collaborative projects, and what to expect when sharing your ideas with us, see [working with the tech team]({{ site.baseurl }}/tech-team/).
 
 Before building, use [testing your startup idea]({{ site.baseurl }}/testing-your-idea/) to identify a customer need, challenge assumptions, and choose a focused experiment.
+
+{% include essential_reading.html
+  title="Tech Team x PropEco"
+  url="https://geovation.uk/insights/tech-team-x-propeco/"
+  source="Geovation Tech Team blog"
+  description="See how the team worked with PropEco to connect property and climate data."
+%}
 
 ## 2. Core data access
 
@@ -135,3 +142,18 @@ AI coding assistants can speed up development, but clinics frequently uncover tw
 - **Back up 2FA recovery codes**: Store recovery codes in your team password manager—phones get replaced, dropped, or lost more often than you'd think.
 - **Lock down API keys**: Restrict production keys by domain referer or IP in the OS Data Hub and cloud dashboards so they can't be reused elsewhere if exposed.
 
+## 7. Explore data
+
+- **Give yourself time**: We could be biased but geospatial data provides some of the richest options for satisfying data exploration. Make sure you have time to explore the data.
+
+<figure class="editorial-figure">
+  <img src="https://geovation.uk/wp-content/smush-webp/2023/10/Picture1-edit.png.webp" alt="Calendar heatmap of average daily temperatures, highlighting current and proposed summer holiday periods." loading="lazy">
+  <figcaption>Comparing possible summer holiday dates using Met Office HadUK-Grid and OS AddressBase data. <a href="https://geovation.uk/insights/when-should-the-summer-holidays-be/">Read the Tech Team's analysis</a>.</figcaption>
+</figure>
+
+{% include essential_reading.html
+  title="When should the summer holidays be?"
+  url="https://geovation.uk/insights/when-should-the-summer-holidays-be/"
+  source="Geovation Tech Team blog"
+  description="Explore how school locations and historical weather grids can be combined to compare possible holiday dates."
+%}

@@ -17,7 +17,6 @@ Geovation works with the **Department for Environment, Food and Rural Affairs (D
 
 - **Portal:** [eodatahub.org.uk](https://eodatahub.org.uk/)
 - Supported by NERC and SAC: satellite viewer, APIs, and data downloads (Sentinel, Landsat, land cover, climate metrics).
-- Great for tracking vegetation health (NDVI), soil moisture, flood extents, and land use changes.
 
 ### Defra data services
 
@@ -27,27 +26,6 @@ Use the [Defra Data Services Platform](https://environment.data.gov.uk/) when sc
 
 - Data from the British Geological Survey (BGS), UK Centre for Ecology & Hydrology (UKCEH), and National Centre for Atmospheric Science (NCAS).
 - Includes radon, superficial geology, Land Cover Plus, and climate projections.
-
-## Examples in practice
-
-<figure class="editorial-figure">
-  <img src="https://geovation.uk/wp-content/smush-webp/2023/10/Picture1-edit.png.webp" alt="Calendar heatmap of average daily temperatures, highlighting current and proposed summer holiday periods." loading="lazy">
-  <figcaption>Comparing possible summer holiday dates using Met Office HadUK-Grid and OS AddressBase data. <a href="https://geovation.uk/insights/when-should-the-summer-holidays-be/">Read the Tech Team's analysis</a>.</figcaption>
-</figure>
-
-{% include essential_reading.html
-  title="When should the summer holidays be?"
-  url="https://geovation.uk/insights/when-should-the-summer-holidays-be/"
-  source="Geovation Tech Team blog"
-  description="Explore how school locations and historical weather grids can be combined to compare possible holiday dates."
-%}
-
-{% include essential_reading.html
-  title="Tech Team x PropEco"
-  url="https://geovation.uk/insights/tech-team-x-propeco/"
-  source="Geovation Tech Team blog"
-  description="See how the team worked with PropEco to connect property and climate data."
-%}
 
 ## Quick startup one-liners for environmental APIs
 
@@ -73,7 +51,3 @@ These examples need `curl` and `jq`. The flood-warning query prints nothing when
   lang="bash"
   code="curl -fsSL 'https://data.gov.uk/api/3/action/package_search?q=defra+spatial&rows=3' | jq '.result.results[] | {title: .title, url: .resources[0].url}'"
 %}
-
-## Land use & satellite technical advice
-
-Wrestling with Cloud Optimized GeoTIFFs (COGs), STAC catalogs, or Python raster pipelines (Rasterio, GDAL)? [Book a 30-minute tech clinic]({{ site.baseurl }}/tech-team/) with us.

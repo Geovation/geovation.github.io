@@ -11,7 +11,7 @@ published: true
 
 **GB name index** combines Ordnance Survey [OS Open Names](https://www.ordnancesurvey.co.uk/products/os-open-names) and [Overture Maps Places](https://overturemaps.org/) into one searchable index of place names across Great Britain.
 
-It is built by the Geovation Tech Team for startups and developers who need instant place search or place-name autocompletion without paying commercial geocoding fees or maintaining backend search servers.
+It is built by the Geovation Tech Team for startups and developers who need an instant prototype for place search or place-name autocompletion without paying commercial geocoding fees or maintaining backend search servers. While it is a decent solution, it is designed to get you to a demonstrable point, for commercial application you should assess your data needs and user experience requirements first.
 
 {% include repo_card.html
   repo="Geovation/gb-name-index"

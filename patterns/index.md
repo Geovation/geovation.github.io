@@ -1,6 +1,6 @@
 ---
 title: Technical patterns
-summary: "Reusable approaches to address enrichment, spatial filtering, scoring, and data-service migration."
+summary: "Reusable approaches to infrastructure, address enrichment, spatial filtering, scoring, and data-service migration."
 portal_summary: "Starting blueprints for prototypes and proofs of concept: property pipelines, site screening, and catchments."
 parent: Tools and guides
 nav_order: 6
@@ -10,13 +10,41 @@ published: true
 
 # Technical patterns
 
-These patterns describe approaches to common problems when working with geospatial data and spatial operations. Each pattern solves a specific architectural challenge and can be adapted across different domains and datasets.
+These patterns describe approaches to common web application and geospatial challenges. Each pattern can be adapted across different domains and datasets.
 
-## 1. Address-driven enrichment
+## 1. Basic web application architecture
 
-**Problem**: User input is free-form text (addresses, postcodes, place names) in multiple formats and varying quality. You need to resolve it to an authoritative location, then join contextual data from multiple sources without repeating string matching.
+**Problem**: You need a simple way for users to interact with your application, access data and use external services.
 
-**Solution**: Normalize addresses to a standard reference identifier through a dedicated geocoding or address lookup service. Use that identifier as a clean foreign key to retrieve attributes from multiple downstream sources.
+**Solution**: Serve a frontend to the user's browser and connect it to a backend API. The backend handles application logic, reads and writes data, and calls external services where needed.
+
+<figure class="diagram-figure" markdown="1">
+
+```mermaid
+flowchart LR
+    accTitle: Basic web application architecture
+    accDescr: A user interacts with a frontend in their browser. The frontend exchanges requests and responses with a backend API, which accesses a database and external services.
+    A[User] --> B[Frontend in browser]
+    B <--> C[Backend API]
+    C <--> D[(Database)]
+    C <--> E[External APIs and data services]
+```
+
+<figcaption>A browser-based frontend communicates with a backend that manages data and external service access.</figcaption>
+</figure>
+
+### Why this pattern works
+
+- **Clear responsibilities**: The frontend handles the interface; the backend handles validation, application logic and data access.
+- **Protected credentials**: Keep secret API keys on the backend, not in browser code. Use authentication and authorisation where the application needs them.
+- **Flexible data**: A database can store application records and, when needed, spatial data for queries.
+- **Example**: A property search app sends an address to its backend, which looks up a location and returns results for the frontend to display on a map.
+
+## 2. Address-driven enrichment
+
+**Problem**: User input is free-form text (addresses, postcodes, place names) in multiple formats and varying quality. You need to resolve it to an authoritative location, then join contextual data from multiple sources without repeating messy string matching.
+
+**Solution**: Normalise addresses to a standard reference identifier through a dedicated geocoding or address lookup service. Use that identifier as a clean foreign key to retrieve attributes from multiple downstream sources.
 
 <figure class="diagram-figure" markdown="1">
 
@@ -38,8 +66,8 @@ flowchart LR
 
 ### Why this pattern works
 
-- **One resolution, many enrichments**: Normalize the address once; reuse the resolved ID for all downstream queries. No repeated fuzzy matching.
-- **Data quality**: Address lookup services handle typos, abbreviations, and multiple format variations. Delegate standardization rather than building it yourself.
+- **One resolution, many enrichments**: Normalise the address once; reuse the resolved ID for all downstream queries. No repeated fuzzy matching.
+- **Data quality**: Address lookup services handle typos, abbreviations, and multiple format variations. Delegate standardisation rather than building it yourself.
 - **Efficient joins**: After resolution, all subsequent lookups are integer/ID-based, not string-based.
 - **Example**: Residential address → property boundaries + flood risk + local regulations; business location → zoning + accessibility + utility coverage; street segment → maintenance schedules + asset inventory.
 
@@ -50,7 +78,7 @@ flowchart LR
   description="Learn why address matching matters and how reference data and UPRNs help link inconsistent address records."
 %}
 
-## 2. Multi-criteria asset scoring
+## 3. Multi-criteria asset scoring
 
 **Problem**: You need to evaluate a large set of assets (properties, land parcels, locations) against multiple weighted criteria to rank or filter them.
 
@@ -80,7 +108,7 @@ flowchart LR
 - **Spatial efficiency**: Query contextual data once per asset, then apply scoring logic in-process or in a database view.
 - **Example**: Solar potential scoring (roof geometry + angle + cloud cover + local incentives), property valuation (location + size + condition + market trends).
 
-## 3. Spatial eligibility filtering
+## 4. Spatial eligibility filtering
 
 **Problem**: Users or systems need to determine whether specific geographic areas meet complex, overlapping criteria defined by policy or business rules (grant eligibility, compliance zones, service coverage, etc.).
 
@@ -110,7 +138,7 @@ flowchart LR
 - **Audit trail**: The result shows which rules matched and why, supporting compliance and user confidence.
 - **Example**: Grant scheme eligibility (intersection with Nitrate Vulnerable Zones, SSSIs, catchment areas), service coverage areas, zoning compliance.
 
-## 4. Two-stage spatial filtering
+## 5. Two-stage spatial filtering
 
 **Problem**: Scanning large candidate datasets against many spatial constraints is computationally expensive. You need to eliminate obvious non-starters before running costly geometric operations.
 
@@ -138,9 +166,9 @@ flowchart LR
 - **Performance**: Attribute filtering (indexed columns, bounding boxes) is orders of magnitude faster than polygon intersections.
 - **Deterministic results**: Hard exclusions (simple rules, NO exceptions) are applied first; soft criteria (scoring, ranking) applied to remainders.
 - **Cost control**: Geometric operations are expensive; running them only on qualified candidates keeps cloud costs predictable.
-- **Example**: Site sourcing (exclude flood zones and protected areas, then calculate net developable area), supplier discovery (exclude by region, then check service boundaries), facility siting (exclude by distance to infrastructure, then optimize access routes).
+- **Example**: Site sourcing (exclude flood zones and protected areas, then calculate net developable area), supplier discovery (exclude by region, then check service boundaries), facility siting (exclude by distance to infrastructure, then optimise access routes).
 
-## 5. Isochrone-based proximity analysis
+## 6. Isochrone-based proximity analysis
 
 **Problem**: Simple distance (radius) metrics don't match how people or resources actually move. Travel time, walking routes, and infrastructure barriers make straight-line distance misleading.
 
@@ -167,7 +195,7 @@ flowchart LR
 - **Real-world accuracy**: Rivers, railways, and road networks create barriers that radial buffers ignore.
 - **Transparent methodology**: Travel time is a clear, understandable metric; easier to explain than algorithmic distance weighting.
 - **Spatial counting**: Once the isochrone is generated, counting or ranking intersecting features is straightforward and reproducible.
-- **Example**: Retail catchment analysis (walking time to stores), access to public services (transit time to hospitals), neighborhood amenity scoring (accessible parks and schools).
+- **Example**: Retail catchment analysis (walking time to stores), access to public services (transit time to hospitals), neighbourhood amenity scoring (accessible parks and schools).
 
 <figure class="editorial-figure">
   <img src="https://geovation.uk/wp-content/smush-webp/2023/08/image-7.png.webp" alt="Map comparing road and rail routes between Rannoch and Bridge of Orchy stations in Scotland." loading="lazy">
@@ -181,7 +209,7 @@ flowchart LR
   description="See how the team used PostGIS and pgRouting to compare road and rail routes between stations."
 %}
 
-## 6. Database-driven legacy service migration
+## 7. Database-driven legacy service migration
 
 **Problem**: You have working legacy systems (older APIs, distributed services, or custom microservices) that handle complex business logic. Rewriting them from scratch is risky and expensive. You need to migrate to a cleaner architecture without breaking clients.
 
@@ -209,4 +237,4 @@ flowchart LR
 - **API schema parity**: Matching response structure and field names exactly means frontend clients need zero changes, reducing deployment risk.
 - **Phased cutover**: Run both endpoints concurrently, verify data parity on identical records, then redirect traffic gradually.
 - **Decommission confidently**: Once traffic is stable on the new service, remove old infrastructure (virtual machines, storage, serverless routes) cleanly.
-- **Example**: Consolidating separate microservices (address resolution, geocoding, boundary queries) into a single backend; migrating from custom Flask/FastAPI apps to a managed platform; retiring legacy EC2 instances in favor of containerized services.
+- **Example**: Consolidating separate microservices (address resolution, geocoding, boundary queries) into a single backend; migrating from custom Flask/FastAPI apps to a managed platform; retiring legacy EC2 instances in favour of containerised services.

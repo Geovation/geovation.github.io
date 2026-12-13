@@ -9,23 +9,23 @@ published: true
 
 # Desktop GIS and data tools
 
-Before writing a line of code, desktop GIS tools like [QGIS](https://qgis.org/) and command-line utilities like GDAL/OGR are often the fastest way to sanity-check spatial data.
+Before writing a line of code, desktop GIS tools like [QGIS](https://qgis.org/) and command-line utilities like GDAL/OGR are often the fastest way to explore spatial data.
 
 ## QGIS quickstart
 
 [QGIS](https://qgis.org/) is the open-source industry standard desktop GIS.
 
-For data to immediately explore [OS Open Data](https://osdatahub.os.uk/data/downloads/open) downloads offer a quick way to get started with data.
+- **Sanity check data:** Drag and drop GeoJSON, Shapefiles, or GeoPackages to verify real-world alignment.
+- **Inspect schemas:** Review column names and data types.
+- **Reproject:** Convert layers between British National Grid (`EPSG:27700`) in metres and Web Mercator (`EPSG:3857`).
+
+For data to immediately explore, [OS Open Data](https://osdatahub.os.uk/data/downloads/open) downloads offer a quick place to get started.
 
 Also, [Geofabrik's UK OpenStreetMap downloads](https://download.geofabrik.de/europe/united-kingdom.html) link to national PBF data and smaller regional extracts, with GIS-ready formats where available. Check ODbL licensing and attribution requirements.
 
-- **Sanity check data:** Drag and drop GeoJSON, Shapefiles, or GeoPackages to verify real-world alignment.
-- **Inspect schemas:** Review column names, data types, and null counts before designing database tables.
-- **Reproject:** Convert layers between British National Grid (`EPSG:27700`) in metres and Web Mercator (`EPSG:3857`).
-
 For a small selection of features rather than a whole extract, use [Overpass Turbo](https://overpass-turbo.eu/) to query OpenStreetMap tags in a local area and export GeoJSON to inspect in QGIS. Use regional extracts instead of the public query service for large bulk downloads.
 
-## Command-line one-liners: GDAL and OGR
+## Sample command-line one-liners
 
 {% include code_snippet.html
   title="Convert Shapefile to GeoPackage"

@@ -29,10 +29,10 @@ The National Geographic Database (OS NGD) is the central spatial data platform f
 
 ## Accessing OS NGD via the OS Data Hub
 
-All OS data is accessed through the [OS Data Hub](https://osdatahub.os.uk/). There are three main ways to consume NGD data:
+All OS data is accessed through the [OS Data Hub](https://osdatahub.os.uk/). There are multiple ways to consume NGD data:
 
-- **OS NGD API - Features**: Vector features returned as GeoJSON via the Open Geospatial Consortium (OGC) API - Features standard. Query by bounding box (`bbox`), geometry intersection, or Common Query Language (CQL) filter. Web Feature Service (WFS) enabled for desktop GIS.
-- **OS NGD API - Tiles**: Vector tiles for client-side rendering in MapLibre GL, Mapbox, or QGIS.
+- **OS NGD API - Features**: Vector features returned as GeoJSON via an Open Geospatial Consortium (OGC) API - Features standard. Query by bounding box (`bbox`), geometry intersection, or Common Query Language (CQL) filter. Web Feature Service (WFS) enabled for desktop GIS.
+- **OS NGD API - Tiles**: Vector tiles for client-side rendering in web maping such as MapLibre GL, Mapbox, or desktop software such as QGIS.
 - **OS Select + Build**: Create custom data packages filtered down to specific feature types and geographic areas. Generates flat files for local database ingestion and storage efficiency.
 
 {% include essential_reading.html
@@ -42,16 +42,16 @@ All OS data is accessed through the [OS Data Hub](https://osdatahub.os.uk/). The
   description="Plan access, data packages, updates, and API projects as your team starts using OS data."
 %}
 
-## Other essential OS APIs
+## Other essential APIs
 
 - **OS Vector Tile API**: Multi-zoom basemaps in Web Mercator (`EPSG:3857`) and British National Grid (`EPSG:27700`).
 - **OS Places API**: Address and postcode lookup matching against AddressBase Premium and Royal Mail Postcode Address File (PAF) data.
-- **OS Downloads API**: Automated downloads of open and premium data packages.
+- **OS Downloads API**: Automated downloads of open and premium data.
 - **More than maps**: Invaluable OS guides on coordinate reference systems, address matching, and routing algorithms at [docs.os.uk/more-than-maps](https://docs.os.uk/more-than-maps).
 
 ## Ellipsis Drive sample data
 
-So you can experiment with real data before committing to production infrastructure, we host sample extracts on [Ellipsis Drive](https://ellipsis-drive.com/):
+So you can experiment with real data before committing to production, we host sample extracts on [Ellipsis Drive](https://ellipsis-drive.com/):
 
 - **20 15km x 15km grids**: Rich OS data extracts covering England, Scotland, and Wales across urban, suburban, rural, and coastal landscapes.
 - **HM Land Registry National Polygon Service**: Legal boundary parcels across England and Wales.

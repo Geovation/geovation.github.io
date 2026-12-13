@@ -8,7 +8,7 @@ published: true
 
 # Working with the Geovation tech team
 
-Find out how to work with our developers and data specialists: what we can help with, what to expect from a clinic or collaboration, and how we handle your confidence.
+Find out how to work with our developers and data specialists: what we can help with and what to expect from a clinic or collaboration.
 
 For practical guidance on data, architecture, and security, see the [startup tech handbook]({{ site.baseurl }}/handbook/).
 
@@ -18,9 +18,9 @@ For practical guidance on data, architecture, and security, see the [startup tec
 
 ### Good faith, confidence, and community
 
-We work with founders in good faith and in confidence. We don't usually sign non-disclosure agreements (NDAs), but we do our best to protect the information you share with us. Let us know if something is particularly sensitive or if you have concerns about sharing it.
+We work with founders in good faith and in confidence and do our best to protect the information you share with us. Let us know if something is particularly sensitive or if you have concerns about sharing it.
 
-Geovation is an open ecosystem, and we can introduce you to other members of the community when that's helpful. We can discuss what you're comfortable sharing before making an introduction.
+Geovation is an open ecosystem that often celebrates each other's achievements, and shares learnings together. We can introduce you to other members of the community when that's helpful. We can discuss what you're comfortable sharing before making an introduction.
 
 <figure class="editorial-figure">
   <img src="https://geovation.uk/wp-content/smush-webp/2023/06/20230615_173052-scaled.jpg.webp" alt="A glass globe trophy for the 2023 Geospatial Innovation Awards." loading="lazy">

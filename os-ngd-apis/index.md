@@ -13,14 +13,6 @@ The Ordnance Survey National Geographic Database (OS NGD) APIs let you query Gre
 
 Access is managed through the [OS Data Hub](https://osdatahub.os.uk/).
 
-## OS NGD API architecture
-
-There are three main ways to pull NGD data into your project:
-
-1. **OS NGD API - Features**: Follows the Open Geospatial Consortium (OGC) API - Features standard. Returns raw GeoJSON vector features queried by bounding box (`bbox`), geometry intersection, or Common Query Language (CQL) attribute filters. Web Feature Service (WFS) enabled for desktop GIS.
-2. **OS NGD API - Tiles**: Serves vector tiles directly for visual map rendering in MapLibre GL, Mapbox, or desktop GIS.
-3. **OS Select + Build**: Custom data package generator. Select exact feature types and geographic areas to download flat files for bulk database ingestion and offline processing efficiency.
-
 ## Quick API query patterns
 
 Set `OS_API_KEY` in your shell to a key with access to OS NGD API - Features. The examples use `curl` and `jq`.
@@ -48,7 +40,7 @@ curl -fsSG 'https://api.os.uk/features/ngd/ofa/v1/collections/bld-fts-buildingpa
 
 Querying the raw NGD API across multiple collections or large boundary polygons means handling pagination, coordinate transformations, and rate limits yourself.
 
-To save you writing all that plumbing, Murray on our Tech Team built the open-source **Catalyst NGD Wrappers**:
+To save you writing all that plumbing, Murray in our Tech Team built the open-source **Catalyst NGD Wrappers**:
 
 {% include repo_card.html
   repo="Geovation/catalyst-ngd-wrappers-python"

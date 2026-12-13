@@ -20,7 +20,7 @@ Start with one customer group and a specific situation. Write down:
 - **Their alternatives**: What do they do today, including spreadsheets, a service provider, or doing nothing?
 - **Your proposed benefit**: What would be better for them, and how is it different from their current approach?
 
-For example: a property manager checking flood exposure across a portfolio may spend time bringing addresses and datasets together. A proposed service could make that comparison easier. Both the problem and the benefit are assumptions until you investigate them.
+For example: a property manager checking flood exposure across a portfolio may spend time bringing addresses and datasets together. A proposed service could make that comparison easier. Both the problem and the benefit are assumptions until you properly investigate them.
 
 Compare your idea with the alternatives people actually use, not just products that look like yours. Note where your offer is stronger or weaker and what would make switching worthwhile. Be explicit about what it does **not** solve.
 

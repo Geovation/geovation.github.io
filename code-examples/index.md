@@ -9,20 +9,23 @@ published: true
 
 # Code examples
 
-Practical Python labs from the Geovation Tech Team. Each link opens the individual example on GitHub, where you can read or download the full script. We keep the code in [Geovation/code_examples_labs](https://github.com/Geovation/code_examples_labs) rather than duplicating it here.
+These are a set of practical labs from the Geovation Tech Team. Each link opens the individual example on GitHub, where you can read or download the full script. We keep the code in [Geovation/code_examples_labs](https://github.com/Geovation/code_examples_labs) rather than duplicating it here.
 
 ## Before you start
+
+The majority of examples require an OS API key. If you are developing a product you can have your project set to development mode rather than production.
 
 - Use Python and install the dependencies imported by your chosen script. Most examples use `requests`; the street-search example also uses `shapely`.
 - Create an [OS Data Hub](https://osdatahub.os.uk/) project with access to the APIs the example calls. Replace the API-key placeholder locally and never commit a real key.
 - Check the script's collection versions, coordinates, input values, and data licensing before running it.
 - Code examples are MIT licensed. OS data and API terms apply separately.
 
-For bulk address matching, start with the repository's [sample address CSV](https://github.com/Geovation/code_examples_labs/blob/master/Data/sample_addresses.csv).
+For bulk address matching, you can refer to the repository's [sample address CSV](https://github.com/Geovation/code_examples_labs/blob/master/Data/sample_addresses.csv).
 
 See [Using OS NGD APIs]({{ site.baseurl }}/os-ngd-apis/) for API setup and reusable wrappers.
 
 {% for section in site.data.code_examples %}
+
 ## {{ section.title }}
 
 <div class="portal-grid example-grid">

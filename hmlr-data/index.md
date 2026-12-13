@@ -22,21 +22,29 @@ HM Land Registry (HMLR) tracks land and property ownership across England and Wa
 ### Title descriptor and UPRN lookup
 
 - Links title numbers directly to Unique Property Reference Numbers (UPRNs) and physical addresses.
-- **UPRN as a spine**: Make the UPRN your primary identifier across property tables. It lets you connect titles, Ordnance Survey (OS) NGD addresses, Energy Performance Certificate (EPC) ratings, and planning records without having to wrestle with fuzzy address matching.
+- **UPRN as a spine**: Make the UPRN your primary identifier across property tables. It lets you connect titles, Ordnance Survey (OS) NGD addresses, Energy Performance Certificate (EPC) ratings, and other records without having to wrestle with fuzzy address matching.
 
 For energy-efficiency enrichment, the government's [energy performance of buildings data service](https://get-energy-performance-data.communities.gov.uk/) provides EPC and Display Energy Certificate bulk downloads and an API for England and Wales; registration is required. For planning context in England, use the [MHCLG Planning Data Platform](https://www.planning.data.gov.uk/) to explore conservation areas, listed buildings, and brownfield land through its map, downloads, or API.
 
 ### Price Paid Data (PPD)
 
-- An open dataset tracking residential property sales in England and Wales sold for full market value since 1995.
-- Free under the Open Government Licence (OGL) and updated monthly. Great for valuation models and quick pricing prototypes.
+- An open dataset tracking residential property sales in England and Wales since 1995.
+- Free under the Open Government Licence (OGL) and updated monthly.
+- Since 28 August 2026, separate monthly lookup tables link transaction identifiers to UPRNs and INSPIRE IDs for newly published records, not previously published data. Download the [UPRN lookup](https://www.gov.uk/government/statistical-data-sets/transaction-unique-identifier-and-uprn-look-up-table-dataset) and check its attribution and licensing conditions.
+
+{% include essential_reading.html
+  title="HM Land Registry to provide property identifiers for Price Paid Data"
+  url="https://www.gov.uk/government/news/hm-land-registry-to-provide-property-identifiers-for-price-paid-data-from-28-august"
+  source="HM Land Registry"
+  description="The announcement explains the UPRN and INSPIRE ID lookup tables and their intended uses."
+%}
 
 ## INSPIRE Index Polygons
 
 The INSPIRE Index Polygons dataset gives you indicative boundary outlines for registered freehold properties across England and Wales. It was originally published to meet the European INSPIRE Directive and is free to use under the Open Government Licence (OGL).
 
 - **Freehold only**: Covers over 28 million registered freehold properties, but leaves out leaseholds (which you'll find in the [National Polygon Service](#national-polygon-service-nps)).
-- **Light on attributes**: Kept intentionally simple for privacy. Polygons include an `INSPIREID` (National Cadastral Reference) and the boundary geometry, but **no** title numbers, owner names, or addresses.
+- **Light on attributes**: Polygons include an `INSPIREID` (National Cadastral Reference) and the boundary geometry, but **no** title numbers, owner names, or addresses.
 - **Coverage and updates**: Updated monthly and organised by Local Authority district.
 - **When to use**: Great for showing parcel boundaries on a map in open-data or early-stage prototypes where you don't need full title ownership or leasehold records.
 
@@ -74,11 +82,35 @@ with open("pp-monthly.csv", newline="", encoding="utf-8") as file:
 
 ## Combining HMLR and OS data
 
-A standard Geovation prototype flow:
+An example prototype flow:
 
 1. **OS Places API**: Resolve user address input to a definitive `UPRN`.
 2. **HMLR UPRN lookup**: Retrieve the title number.
 3. **HMLR National Polygon Service**: Display the legal boundary polygon on an OS vector basemap.
-4. **HMLR Price Paid Data**: Show transaction history.
+4. **HMLR Price Paid Data**: Use the transaction-to-UPRN lookup to find matching recent records; older records may need address matching.
+
+<figure class="diagram-figure" markdown="1">
+
+```mermaid
+flowchart LR
+    accTitle: Combining HMLR and OS data
+    accDescr: Resolve an address with OS Places to get a UPRN, use it to find a title boundary and transaction identifiers through separate HMLR lookups, then combine Price Paid Data and the boundary with an OS basemap.
+    A[User enters an address] --> B[OS Places API]
+    B --> C[UPRN]
+    C --> D[HMLR UPRN lookup]
+    D --> E[Title number]
+    E --> F[HMLR National Polygon Service]
+    F --> G[Property view]
+    H[OS vector basemap] --> G
+    C --> I[Transaction-to-UPRN lookup]
+    I --> K[Transaction identifiers]
+    K --> J[HMLR Price Paid Data]
+    J --> G
+```
+
+<figcaption>Use the UPRN and HMLR lookups to bring title boundaries and available recent transactions into a property view.</figcaption>
+</figure>
+
+The UPRN lookup joins to Price Paid Data using the **transaction unique identifier**, not the title number. It covers new monthly records published from 28 August 2026, not previously published datasets; some transactions have no UPRN and a transaction can have more than one. Older or unmatched records may need address matching, which can be uncertain. See the [lookup technical specification](https://www.gov.uk/government/statistical-data-sets/technical-specification-transaction-unique-identifier-and-uprn-look-up-table-dataset) for limitations.
 
 Need advice on property data schemas? [Book a 30-minute tech clinic]({{ site.baseurl }}/tech-team/).
