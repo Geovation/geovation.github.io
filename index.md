@@ -12,12 +12,6 @@ published: true
 
 We help founders build products on location, land, environmental, and property data.
 
-## Our partners
-
-Geovation is run by Ordnance Survey with our partners:
-
-{% include partner_cards.html %}
-
 ## What the tech team does
 
 1. **Tech clinics**: Free 30-minute 1:1 sessions on data, architecture, and code.
@@ -28,6 +22,10 @@ Geovation is run by Ordnance Survey with our partners:
 [Book a tech clinic](https://outlook.office.com/book/TechClinics@OrdnanceSurvey.onmicrosoft.com/?ismsaljsauthenabled){: .btn .btn-primary .mr-2 }
 [Working with the tech team]({{ site.baseurl }}/tech-team/){: .btn }
 
-## Explore the site
-
 {% include portal_grid.html %}
+
+## Our partners
+
+Geovation is run by Ordnance Survey with our partners:
+
+{% include partner_cards.html %}

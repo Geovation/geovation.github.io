@@ -1,7 +1,7 @@
 ---
 title: Technical patterns
 summary: "Reusable approaches to infrastructure, address enrichment, spatial filtering, scoring, and data-service migration."
-portal_summary: "Starting blueprints for prototypes and proofs of concept: property pipelines, site screening, and catchments."
+portal_summary: "Starting blueprints for prototypes and proofs of concept"
 parent: Tools and guides
 nav_order: 6
 has_children: false
