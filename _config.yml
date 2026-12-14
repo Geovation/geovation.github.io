@@ -75,7 +75,7 @@ defaults:
   - scope:
       path: "catalist/Soil.md"
     values:
-      summary: "Soil information and nutrient-neutrality catchments for land-use analysis."
+      summary: "Geological characteristics, soil properties, and environmental hazards."
   - scope:
       path: "catalist/Vegetation.md"
     values:
