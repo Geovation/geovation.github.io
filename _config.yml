@@ -21,7 +21,7 @@ defaults:
     values:
       summary: "Address records, UPRNs, postcodes, and property lookup datasets."
   - scope:
-      path: "catalist/Administrative Boundaries.md"
+      path: "catalist/Boundaries.md"
     values:
       summary: "Administrative and statistical boundaries, built-up areas, and boundary lines."
   - scope:
