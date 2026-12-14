@@ -7,20 +7,27 @@ has_children: true
 
 # Catalist
 
-Catalist is our directory of geospatial, property, and environmental data sources, organised by theme.
+Catalist is our list of useful data sources, categorised by key themes, browsable via the table of contents on this page.
 
-For every dataset, we track:
+For each dataset, we compile metadata for:
 
-- Dataset name and what it covers
-- Primary and secondary categories
-- Access methods (file downloads, APIs, WMS/WFS)
-- Licensing (open vs premium)
-- Links directly to the data and documentation
+- Dataset name
+- Description
+- Primary category and secondary category (themes)
+- Primary and secondary access method (i.e. file format or API)
+- Licensing (either open or premium)
+- Data link
+- Documentation link
 
-## Keeping Catalist up to date
+## Maintenance
 
-The underlying data lives in a CSV file in our Catalist GitHub repository:
+We have compiled the original list of data, which is maintained as a CSV spreadsheet file within our Catalist GitHub repository.
 
-- [GitHub repository: Catalist](https://github.com/Geovation/catalist)
+- [GitHub Repository: Catalist](https://github.com/Geovation/catalist)
 
-We love contributions! If you know of a great dataset we've missed or spot details that need updating, feel free to open a pull request or drop the Tech Team a line.
+We welcome people to contribute to the list, either to:
+
+- suggest data sources that we haven't covered
+- amend existing information
+
+For the technically minded, you can edit the data and raise a pull request for us to accept, or feel free to get in touch to advise us of any changes.

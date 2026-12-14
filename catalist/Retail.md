@@ -2,21 +2,24 @@
 title: Retail
 has_children: false
 parent: Catalist
-nav_order: 12
+nav_order: 13
 ---
 
 # Retail
 
-| Name                                                                        | Provider                | Licensing | Data link 1                                                                                                                                | Data link 2                                                                | Docs link                                                                                                                                                |
-| --------------------------------------------------------------------------- | ----------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Expedia & Vrbo Property Content](#expedia-&-vrbo-property-content)         | Expedia Group           | Premium   | [Data link 1](https://developers.expediagroup.com/rapid/api/explorer)                                                                      | [Data link 2](https://developers.expediagroup.com/rapid/sdk/java)          | [Docs link](https://developers.expediagroup.com/rapid/lodging/content)                                                                                   |
-| [Retail Centre Boundaries](#retail-centre-boundaries)                       | Geographic Data Service | Open      | [Data link 1](https://data.geods.ac.uk/dataset/retail-centre-boundaries-and-open-indicators/resource/00b4e06a-8189-4771-8ff3-c2dbe9cbd606) |                                                                            | [Docs link](https://data.geods.ac.uk/dataset/retail-centre-boundaries-and-open-indicators)                                                               |
-| [Supermarket Retail Points](#supermarket-retail-points)                     | Geolytix                | Open      | [Data link 1](https://drive.google.com/file/d/1B8M7m86rQg2sx2TsHhFa2d-x-dZ1DbSy/view?pli=1)                                                |                                                                            | [Docs link](https://geolytix.com/blog/supermarket-retail-points/)                                                                                        |
-| [Bank & Building Societies Points](#bank-&-building-societies-points)       | Geolytix                | Open      | [Data link 1](https://drive.google.com/file/d/1RjyAK7qa-qoKtU25KI4e-_mmdxW601tj/view)                                                      |                                                                            | [Docs link](https://geolytix.co.uk/blog/banking-building-societies-locations/)                                                                           |
-| [Google Places](#google-places)                                             | Google                  | Premium   | [Data link 1](https://developers.google.com/maps/documentation/places/web-service/op-overview)                                             |                                                                            | [Docs link](https://developers.google.com/maps/documentation/places/web-service)                                                                         |
-| [HMLR UK Companies Data](#hmlr-uk-companies-data)                           | HM Land Registry        | Open      | [Data link 1](https://use-land-property-data.service.gov.uk/datasets/ccod)                                                                 | [Data link 2](https://use-land-property-data.service.gov.uk/datasets/ocod) | [Docs link](https://use-land-property-data.service.gov.uk/datasets/ccod/tech-spec)                                                                       |
-| [TripAdvisor Locations & Attractions](#tripadvisor-locations-&-attractions) | TripAdvisor             | Premium   | [Data link 1](https://www.tripadvisor.com/developers?screen=credentials)                                                                   |                                                                            | [Docs link](https://tripadvisor-content-api.readme.io/reference/overview)                                                                                |
-| [VOA Non-Domestic Valuations](#voa-non-domestic-valuations)                 | Valuation Office Agency | Open      | [Data link 1](https://voaratinglists.blob.core.windows.net/html/rlidata.htm)                                                               |                                                                            | [Docs link](https://voaratinglists.blob.core.windows.net/html/documents/Compiled%20Rating%20List%20and%20Summary%20Valuation%20Data%20Specification.pdf) |
+| Name                                                                                                        | Provider                | Licensing | Data link 1                                                                                                                                | Data link 2                                                                | Docs link                                                                                                  |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| [Expedia & Vrbo Property Content](#expedia-&-vrbo-property-content)                                         | Expedia Group           | Premium   | [Data link 1](https://developers.expediagroup.com/rapid/api/explorer)                                                                      | [Data link 2](https://developers.expediagroup.com/rapid/sdk/java)          | [Docs link](https://developers.expediagroup.com/rapid/lodging/content)                                     |
+| [Food Hygiene Ratings](#food-hygiene-ratings)                                                               | Food Standards Agency   | Open      | [Data link 1](https://api.ratings.food.gov.uk/Help/Index)                                                                                  | [Data link 2](https://ratings.food.gov.uk/open-data)                       | [Docs link](https://ratings.food.gov.uk/open-data)                                                         |
+| [Retail Centre Boundaries](#retail-centre-boundaries)                                                       | Geographic Data Service | Open      | [Data link 1](https://data.geods.ac.uk/dataset/retail-centre-boundaries-and-open-indicators/resource/00b4e06a-8189-4771-8ff3-c2dbe9cbd606) |                                                                            | [Docs link](https://data.geods.ac.uk/dataset/retail-centre-boundaries-and-open-indicators)                 |
+| [Supermarket Retail Points](#supermarket-retail-points)                                                     | Geolytix                | Open      | [Data link 1](https://drive.google.com/file/d/1B8M7m86rQg2sx2TsHhFa2d-x-dZ1DbSy/view?pli=1)                                                |                                                                            | [Docs link](https://geolytix.com/blog/supermarket-retail-points/)                                          |
+| [Bank & Building Societies Points](#bank-&-building-societies-points)                                       | Geolytix                | Open      | [Data link 1](https://drive.google.com/file/d/1RjyAK7qa-qoKtU25KI4e-_mmdxW601tj/view)                                                      |                                                                            | [Docs link](https://geolytix.co.uk/blog/banking-building-societies-locations/)                             |
+| [Google Places](#google-places)                                                                             | Google                  | Premium   | [Data link 1](https://developers.google.com/maps/documentation/places/web-service/op-overview)                                             |                                                                            | [Docs link](https://developers.google.com/maps/documentation/places/web-service)                           |
+| [HMLR UK Companies Data](#hmlr-uk-companies-data)                                                           | HM Land Registry        | Open      | [Data link 1](https://use-land-property-data.service.gov.uk/datasets/ccod)                                                                 | [Data link 2](https://use-land-property-data.service.gov.uk/datasets/ocod) | [Docs link](https://use-land-property-data.service.gov.uk/datasets/ccod/tech-spec)                         |
+| [Airbnb Listings](#airbnb-listings)                                                                         | InsideAirbnb            | Open      | [Data link 1](https://insideairbnb.com/get-the-data)                                                                                       |                                                                            | [Docs link](https://docs.google.com/spreadsheets/d/1iWCNJcSutYqpULSQHlNyGInUvHg2BoUGoNRIGa6Szc4/edit)      |
+| [OS NGD Admin & Statistical Units - Functional Areas](#os-ngd-admin-&-statistical-units---functional-areas) | Ordnance Survey         | Premium   | [Data link 1](https://osdatahub.os.uk/data/downloads/recipe-library)                                                                       |                                                                            | [Docs link](https://docs.os.uk/osngd/data-structure/administrative-and-statistical-units/functional-areas) |
+| [TripAdvisor Locations & Attractions](#tripadvisor-locations-&-attractions)                                 | TripAdvisor             | Premium   | [Data link 1](https://docs.terra.tripadvisor.com/docs/overview)                                                                            |                                                                            | [Docs link](https://www.tripadvisor.com/developers)                                                        |
+| [VO Rating List](#vo-rating-list)                                                                           | Valuation Office        | Open      | [Data link 1](https://voaratinglists.blob.core.windows.net/html/rlidata.htm#availabledownloads)                                            |                                                                            | [Docs link](https://voaratinglists.blob.core.windows.net/html/rlidata.htm#technicalguidance)               |
 
 ## Expedia & Vrbo Property Content
 
@@ -29,6 +32,20 @@ Various data about property listings on Expedia and Vrbo, including information 
 - **Data link 1:** [Data link 1](https://developers.expediagroup.com/rapid/api/explorer)
 - **Data link 2:** [Data link 2](https://developers.expediagroup.com/rapid/sdk/java)
 - **Docs link:** [Docs link](https://developers.expediagroup.com/rapid/lodging/content)
+
+
+
+## Food Hygiene Ratings
+
+Hygiene ratings for establishments where people eat: restaurants, pubs, cafés, takeaways, hotels etc., scored 1-5. Includes address, geolocation, and basic classification of the esablishment.
+
+- **Category:** Retail
+- **Secondary Category:** Health & Safety
+- **Provider:** Food Standards Agency
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://api.ratings.food.gov.uk/Help/Index)
+- **Data link 2:** [Data link 2](https://ratings.food.gov.uk/open-data)
+- **Docs link:** [Docs link](https://ratings.food.gov.uk/open-data)
 
 
 
@@ -102,6 +119,34 @@ Information about UK (ccod) and overseas (ocod) companies that own property in t
 
 
 
+## Airbnb Listings
+
+Listing, review, and calendar data for Airbnb covering four GB cities: London, Manchester, Bristol, and Edinburgh. Data is scraped from Airbnb and compiled. Includes detailed information about hosts, rooms, amenities, free-text listing and neighbourhood descriptions, and various other statistics. Location is provided as latitude and longitude, though the exact location is not available, as it is jittered by up to 150m.
+
+- **Category:** Retail
+- **Secondary Category:** Places & Points-of-Interest
+- **Provider:** InsideAirbnb
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://insideairbnb.com/get-the-data)
+- **Data link 2:** 
+- **Docs link:** [Docs link](https://docs.google.com/spreadsheets/d/1iWCNJcSutYqpULSQHlNyGInUvHg2BoUGoNRIGa6Szc4/edit)
+
+
+
+## OS NGD Admin & Statistical Units - Functional Areas
+
+Algorithmically derived notional geographical extents of high streets, shopping centres, and retail parks. Derived from clustering of addresses with retail classifications. Further clustering produces three hierarchical functional areas (minor, major, aggregated), with higher layers representing clusters of lower layers. 
+
+- **Category:** Retail
+- **Secondary Category:** 
+- **Provider:** Ordnance Survey
+- **Licensing:** Premium
+- **Data link 1:** [Data link 1](https://osdatahub.os.uk/data/downloads/recipe-library)
+- **Data link 2:** 
+- **Docs link:** [Docs link](https://docs.os.uk/osngd/data-structure/administrative-and-statistical-units/functional-areas)
+
+
+
 ## TripAdvisor Locations & Attractions
 
 Name, address, rating, URLs, reviews and photos of various attractions and locations from TripAdvisor.
@@ -110,20 +155,20 @@ Name, address, rating, URLs, reviews and photos of various attractions and locat
 - **Secondary Category:** Retail
 - **Provider:** TripAdvisor
 - **Licensing:** Premium
-- **Data link 1:** [Data link 1](https://www.tripadvisor.com/developers?screen=credentials)
+- **Data link 1:** [Data link 1](https://docs.terra.tripadvisor.com/docs/overview)
 - **Data link 2:** 
-- **Docs link:** [Docs link](https://tripadvisor-content-api.readme.io/reference/overview)
+- **Docs link:** [Docs link](https://www.tripadvisor.com/developers)
 
 
 
-## VOA Non-Domestic Valuations
+## VO Rating List
 
-Non-domestic rating lists and summary valuations of rateable properties. Includes addresses, descriptions, UARNs, the overall rate, and the rates for the components comprising the full herditament, including car parking and 'plant and machinery'.
+Details about non-domestic/commercial properties, including address, Special Category (SCat) codes and description codes, Unique Address Reference Number (UARN), and ratable values, but not multiplier values. Change update files are published frequently, often bi-monthly. There is a separate file for historic entries for a hereditament, and for many properties there is data for summary valuations, providing component breakdown information for the hereditament's valuation, covering list entries (floor, description, area, price, value), plant & machinery, car parking, and adjustments.
 
-- **Category:** Buildings
-- **Secondary Category:** Retail
-- **Provider:** Valuation Office Agency
+- **Category:** Retail
+- **Secondary Category:** Land & Land Use
+- **Provider:** Valuation Office
 - **Licensing:** Open
-- **Data link 1:** [Data link 1](https://voaratinglists.blob.core.windows.net/html/rlidata.htm)
+- **Data link 1:** [Data link 1](https://voaratinglists.blob.core.windows.net/html/rlidata.htm#availabledownloads)
 - **Data link 2:** 
-- **Docs link:** [Docs link](https://voaratinglists.blob.core.windows.net/html/documents/Compiled%20Rating%20List%20and%20Summary%20Valuation%20Data%20Specification.pdf)
+- **Docs link:** [Docs link](https://voaratinglists.blob.core.windows.net/html/rlidata.htm#technicalguidance)
