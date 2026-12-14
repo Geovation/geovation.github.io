@@ -161,6 +161,14 @@ curl -fsSG 'https://api.os.uk/search/places/v1/postcode' \
 - The Code examples page links to each lab on the upstream default branch (`master`). Update the index when scripts are added, renamed, or removed upstream; do not copy the scripts into this site.
 - `assets/js/accessibility.js` makes overflowing code blocks, diagrams, and tables keyboard-focusable and updates them as the layout resizes. It preserves author-supplied tab order.
 - `assets/js/diagram-lightbox.js` adds a fullscreen view after Mermaid diagrams render. The original diagram remains available if JavaScript or the dialog feature is unavailable.
+- `assets/js/external-links.js` opens external HTTP(S) links in a new tab and indicates this visually and to screen readers. Internal and non-HTTP links retain their normal behaviour; without JavaScript, links use their authored targets.
+- `assets/js/link-status.js` marks links using the latest nightly check. Links still work normally if results are unavailable or over 72 hours old.
+
+### External link checks
+
+The scheduled `check_external_links.yml` workflow checks external HTTP(S) links on published pages listed in the site's search index, including Catalist. It publishes `link-status.json` to the `link-check-results` branch; visitors' browsers fetch the results from GitHub. Run it manually with workflow dispatch when needed. Pages excluded from search and links generated only in the browser are not checked. Add other sites hosted on the same origin to `_data/external_sites.json` so they are recognised as external.
+
+HTTP 404 and 410 responses are marked broken. Other errors, including access blocks and timeouts, are unverified rather than presumed broken. Successful redirects are flagged except for HTTP-to-HTTPS upgrades and trailing-slash changes. Link fragments are not checked. If page discovery fails, the workflow fails without replacing the previous results.
 
 ## Accessibility checks
 

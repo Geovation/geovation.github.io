@@ -1,0 +1,53 @@
+name: Check external links
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: external-link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check published links
+        run: python3 scripts/check_external_links.py "$RUNNER_TEMP/link-status.json"
+
+      - name: Publish results to dedicated branch
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const { owner, repo } = context.repo;
+            const branch = "link-check-results";
+            try {
+              await github.rest.git.getRef({ owner, repo, ref: `heads/${branch}` });
+            } catch (error) {
+              if (error.status !== 404) throw error;
+              await github.rest.git.createRef({
+                owner, repo, ref: `refs/heads/${branch}`, sha: context.sha
+              });
+            }
+            let sha;
+            try {
+              const response = await github.rest.repos.getContent({
+                owner, repo, path: "link-status.json", ref: branch
+              });
+              sha = response.data.sha;
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, branch, path: "link-status.json", sha,
+              message: "Update link-check results\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",
+              content: fs.readFileSync(`${process.env.RUNNER_TEMP}/link-status.json`).toString("base64")
+            });

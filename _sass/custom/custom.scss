@@ -1335,6 +1335,22 @@ div:has(> svg[id^="mermaid-"]) {
 // -----------------------------------------------------------------------------
 // Progressive enhancement of synced Catalist Markdown.
 // -----------------------------------------------------------------------------
+.link-status {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0.1em 0.4em;
+  border-radius: 0.2em;
+  background: #fff3cd;
+  color: #664d03;
+  font-size: 0.75em;
+  font-weight: 700;
+}
+
+.link-status--broken {
+  background: #fce8e8;
+  color: #8b1616;
+}
+
 .main-content {
   h2[id] {
     margin-top: 2.75rem;
