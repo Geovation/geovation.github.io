@@ -1,7 +1,11 @@
 {
-  "checked_at": "2026-12-15T23:40:35.708743+00:00",
+  "checked_at": "2026-12-16T14:46:25.684668+00:00",
   "links": {
     "https://admin.getaddress.io/account/sign-up": {
+      "reason": "HTTP 403",
+      "status": "unverified"
+    },
+    "https://apicatalog.verisk.com/docs/uk-data-api/zi70nw727oya9-verisk-uk-claims-data-api": {
       "reason": "HTTP 403",
       "status": "unverified"
     },
@@ -10,8 +14,8 @@
       "status": "broken"
     },
     "https://cadentgas.opendatasoft.com/api/explore/v2.1/console": {
-      "reason": "The read operation timed out",
-      "status": "unverified"
+      "destination": "https://cadentgas.opendatasoft.com/api-console/explore/v2.1/",
+      "status": "redirect"
     },
     "https://commonslibrary.parliament.uk/census-data-how-do-constituencies-with-different-demographics-vote/": {
       "reason": "HTTP 403",
@@ -35,6 +39,10 @@
     },
     "https://data.bus-data.dft.gov.uk/guidance/requirements/?section=apireference": {
       "reason": "HTTP 403",
+      "status": "unverified"
+    },
+    "https://data.ceda.ac.uk/badc/ukmo-hadobs/data/insitu/MOHC/HadOBS/HadUK-Grid": {
+      "reason": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
       "status": "unverified"
     },
     "https://data.gov.uk/": {
@@ -141,156 +149,12 @@
       "destination": "https://download.geofabrik.de/europe/united-kingdom/index.html",
       "status": "redirect"
     },
-    "https://environment.data.gov.uk/": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/asset-management/doc/about": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/asset-management/doc/reference": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/data-requirements-library/revision/current/categories": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/04dc895b-e25d-485d-9b0c-d912a0259da8": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/0dbabff6-588e-44b3-a316-6353c4e47025": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/21e15f12-0df8-4bfc-b763-45226c16a8ac": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/8034d47a-ba8a-4978-aca0-bd5d6e870536": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/8c75e700-d465-11e4-8b5b-f0def148f590": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/8dc2b71d-8cf5-427f-8af9-41a9dbba495a": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/96925695-41e1-4cd3-ae2d-6f05eabc85a3": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/96ab4342-82c1-4095-87f1-0082e8d84ef1": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/dataset/9b0384f8-2664-4a22-9d79-3fa9ca2a83eb": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/defra/c11d1558-7d2f-4a71-9c20-93f02d148ef5/details": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/ecology/api/v1/index.html": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/ecology/explorer/docs/": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/ecology/explorer/downloads/": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/explore/04dc895b-e25d-485d-9b0c-d912a0259da8?download=true": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/explore/8c75e700-d465-11e4-8b5b-f0def148f590?download=True": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/explore/8dc2b71d-8cf5-427f-8af9-41a9dbba495a?download=true": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/file-management-open/data-sets/cf7e9513-2004-4ab7-befa-12294eedde0f/files/RoFRS%20Product%20Description.pdf": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/flood-monitoring/archive": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/flood-monitoring/doc/rainfall": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/flood-monitoring/doc/reference": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/geoservices/datasets/04dc895b-e25d-485d-9b0c-d912a0259da8/ogc/features/v1/openapi?f=text%2Fhtml": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/geoservices/datasets/4aa716ce-f6af-454c-8ba2-833ebc1bde96/ogc/features/v1/openapi?f=text%2Fhtml": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/geoservices/datasets/e417a184-9ec0-4664-a257-d2f123571574/ogc/features/v1/openapi": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/hydrology/doc/reference": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/natural-capital-ecosystem-assessment/about": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/natural-capital-ecosystem-assessment/classifier-search?level=1": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/rpa/api-doc/": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/spatialdata/crow-act-2000-section-4-conclusive-registered-common-land-england/ogc/features/v1": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/spatialdata/lfa-and-moorland-lines-layer/ogc/features/v1": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/spatialdata/sites-of-special-scientific-interest-england/ogc/features/v1": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/survey": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/water-quality/api-docs": {
-      "reason": "HTTP 429",
-      "status": "unverified"
-    },
-    "https://environment.data.gov.uk/water-quality/downloads": {
-      "reason": "HTTP 429",
+    "https://geoportal.statistics.gov.uk/documents/ons::a-guide-to-ons-geography-postcode-products-1/about": {
+      "reason": "<urlopen error [Errno 104] Connection reset by peer>",
       "status": "unverified"
     },
     "https://get-energy-performance-data.communities.gov.uk/type-of-properties": {
-      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiMTIzNTQ0ODQ5MGJkMGEzN2FjYzJiMzBkM2Q3ZTNjYTAiLCJub25jZSI6ImM0MzEyOTI5YjM4ZmUxMjAyODc5YzI5ZmYwYzJhMGI1IiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.YJG1eDDSKxc_dVH7_g9ZG6i_3moMm8sgD9nQ88Q7B1jtWtBpRWxWQM6FRO8Pgc1KL5DZ1qfEwlw1BN_JINRnsXd46hUpEc4BDyj4ZGAsDIkCOZ23FtWSWPgQhv95nSjzYDAMNN7Gx81pb5CaGAHjI55b-ltczjZitGbBdMVDKEWQLqzREZxFVtSzfNsORnF5yvKWf3Zij7sXn2M3OmQYyAqQkQKY6UYwZfsEF-rbDGON1-TaOq_Mck9iCFjfE-QQb2vPCJYAoRVYJ2gSAvm37FLXHGQ4Rw_C4Ukh7VKCuKtEXUVTb2xHZGPSZmmdnrbBzl3N-FF8iJN7ZEQofJ2ejA",
+      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiYmY3OWIyOTUyNzkwMGEzZGFhODg4ZGQ2MGVmMmNjZDIiLCJub25jZSI6ImRjZmM5NTQ0OTZlNzcyZGU3NjQxZTUwYzBlNWNhMTZjIiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.Bkov17764-wPxRB0m9B_wmLS4S3xQe78dT8ARNr6sfwrB4gg932vORtOzmcNOjfiGc2yiDNPkxYWby-moz7WHNlgTKanHDBoitcl9Oe3pAP4-xrtVHhjn5GjBGJv89Ku3vxC72lsOBvqvqbrp_wB3_wvdJCOhEBWje-4AHcLj2o6r9hoSVmMh6AgRwDVm8Hwcy_0LhQq1wWsF3NgnrgZwUbk883piXG6QvZc2MERGnA6KfxiSU-yQNiGaD7SQILwECuQluuQkbZjGpJlkOLuJKyLVmn1Vj_QtQ8gdJUlAP4YNUT3Kg3fbLw6Gv7U9tV177jm0qzjJe-1rji5MG9tvg",
       "status": "redirect"
     },
     "https://maps.nls.uk/geo/find/": {
@@ -301,17 +165,9 @@
       "reason": "HTTP 405",
       "status": "unverified"
     },
-    "https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/about": {
-      "reason": "The read operation timed out",
-      "status": "unverified"
-    },
     "https://nodejs.org/en/learn/": {
       "destination": "https://nodejs.org/learn",
       "status": "redirect"
-    },
-    "https://open-data-sharing-portal-sgn-uk.hub.arcgis.com/search?collection=dataset": {
-      "reason": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-      "status": "unverified"
     },
     "https://opendatacommunities.org/help?tab=api": {
       "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
@@ -449,89 +305,9 @@
       "reason": "HTTP 403",
       "status": "unverified"
     },
-    "https://www.ordnancesurvey.co.uk/": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/blog/effective-basemaps": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/customers/businesses/find-a-business-partner": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
     "https://www.ordnancesurvey.co.uk/documents/partners-secure/sales-enablement/os-enhanced-land-cover-technical-specification.pdf": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/documents/resources/history-retriangulation-great-britain-1935-1962.pdf": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/geodesy-positioning/legacy-data/trig-search": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/geodesy-positioning/os-net": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/boundary-line": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/code-point-polygons": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-features-api": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-gb-address": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-land-use-features": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-maps-api": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-multi-modal-routing-network": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-named-features": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-ngd-api-features": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-open-built-up-areas": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-open-names": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-structure-features": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-transport-features": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://www.ordnancesurvey.co.uk/products/os-water-features": {
-      "reason": "HTTP 403",
-      "status": "unverified"
+      "destination": "https://www.ordnancesurvey.co.uk/account/login?ReturnURL=https%3a%2f%2fwww.ordnancesurvey.co.uk%2fdocuments%2fpartners-secure%2fsales-enablement%2fos-enhanced-land-cover-technical-specification.pdf",
+      "status": "redirect"
     },
     "https://www.thinkbroadband.com/broadband-availability-api": {
       "reason": "HTTP 403",
