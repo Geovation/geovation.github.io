@@ -168,7 +168,7 @@ curl -fsSG 'https://api.os.uk/search/places/v1/postcode' \
 
 The scheduled `check_external_links.yml` workflow checks external HTTP(S) links on published pages listed in the site's search index, including Catalist. It publishes `link-status.json` to the `link-check-results` branch; visitors' browsers fetch the results from GitHub. Run it manually with workflow dispatch when needed. Pages excluded from search and links generated only in the browser are not checked. Add other sites hosted on the same origin to `_data/external_sites.json` so they are recognised as external.
 
-HTTP 404 and 410 responses are marked broken. Other errors, including access blocks and timeouts, are unverified rather than presumed broken. Successful redirects are flagged except for HTTP-to-HTTPS upgrades and trailing-slash changes. Link fragments are not checked. If page discovery fails, the workflow fails without replacing the previous results.
+HTTP 404 and 410 responses are marked broken. Other errors, including access blocks and timeouts, are recorded as unverified but are not shown to visitors. Successful redirects are flagged except for HTTP-to-HTTPS upgrades and trailing-slash changes. Link fragments are not checked. If page discovery fails, the workflow fails without replacing the previous results.
 
 ## Accessibility checks
 

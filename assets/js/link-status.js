@@ -1,8 +1,7 @@
 const linkStatusUrl = document.currentScript.dataset.resultsUrl;
 const linkStatusLabels = {
   broken: "Broken link",
-  redirect: "Redirects",
-  unverified: "Link could not be verified"
+  redirect: "Redirects"
 };
 
 function linkStatusKey(url) {
@@ -38,8 +37,6 @@ fetch(linkStatusUrl)
       status.setAttribute("aria-hidden", "true");
       if (result.status === "redirect" && result.destination) {
         status.title = "Redirects to " + result.destination;
-      } else if (result.status === "unverified" && result.reason) {
-        status.title = result.reason;
       }
       link.append(status);
 
