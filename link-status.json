@@ -1,11 +1,7 @@
 {
-  "checked_at": "2026-12-17T10:21:38.845854+00:00",
+  "checked_at": "2026-12-18T09:57:51.975003+00:00",
   "links": {
     "https://admin.getaddress.io/account/sign-up": {
-      "reason": "HTTP 403",
-      "status": "unverified"
-    },
-    "https://apicatalog.verisk.com/docs/uk-data-api/zi70nw727oya9-verisk-uk-claims-data-api": {
       "reason": "HTTP 403",
       "status": "unverified"
     },
@@ -50,8 +46,8 @@
       "status": "redirect"
     },
     "https://developer.x.com/en/portal/dashboard": {
-      "destination": "https://x.com/login?redirect_after_login=https%3A%2F%2Fdeveloper.x.com%2Fen%2Fportal%2Fdashboard",
-      "status": "redirect"
+      "reason": "HTTP 403",
+      "status": "unverified"
     },
     "https://digital.nhs.uk/data-and-information/publications/ci-hub/summary-hospital-level-mortality-indicator-shmi": {
       "reason": "HTTP 403",
@@ -142,11 +138,11 @@
       "status": "redirect"
     },
     "https://download.geofabrik.de/europe/united-kingdom.html": {
-      "reason": "<urlopen error [Errno 101] Network is unreachable>",
-      "status": "unverified"
+      "destination": "https://download.geofabrik.de/europe/united-kingdom/index.html",
+      "status": "redirect"
     },
     "https://get-energy-performance-data.communities.gov.uk/type-of-properties": {
-      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiMWRjOTMwZGI5YWJjY2VjZjUzM2YzOWQxYjQ0YjgyMmEiLCJub25jZSI6IjZiNGRjMjQzODQwZDcxN2JlZGJjZWQxNGI4ZGRkODM0IiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.vi_iC5Wf6qJ3J5BgH-edPoR6iZT0LdjNBtbwtLxO84lz2V1tKbV-QG72M7vjboBH_g2CIIujkt1CLrY4dt9ZA4Ol7r3n44foxtxTxgFFH8rbPTdyoB9-CqmubVSFNkRewSVI5PB3--QUYvcO3x0HU8WVILuygujJ78OBFazHa1o1lD-p2H3-AWawqk5QLQ6gK0JxyY8nUZNEm1p1MJ4tn8JXd4IVbJ_sFqs42oOPaGPi1TXbvbfDG2Y9-SL0-tY_n6mCI7oX-qHdc1-AfQSYgGWxyiN2jZYet6d0xYREb15W_gJ53RdeHUFAidUteAoVjGhyvcGDLHKJrsGdiAdQvQ",
+      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiNjYzNTFhOTYxM2MyZDU2ODRhNGViYTE2NzdlODEyNWIiLCJub25jZSI6ImNmMzZhZDQ2OWYyZGFiNWI2Njk3NWU4YjdlZDIxMjc2IiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.beJPsaGVDQsNkgGHmRT6xazS0v2yhpdbL9oh_m0B1LkWRopqMUmwROrWuBE_Z8Z9PIwuALL2oMxm03WWXxZ3J7Um1WrUyfVwRga54MmvIHm1GnJZDLUDC5ZW6Z6iGyzqedLo9O3ee6fBAq6r955i5Kxxpcdkt6sOJ2mJhkfDosprHDeC29SSmmsxqRx8Fe-cr9wpakXJsS5ZK_PiS9xBnLv-1iLIfeFhhBdJDfMaTh4pYv5KM2DOF_gB9eDk-aNcEbvOc8LK0XxTKrZXtuTqc0XLCrarSGaQhGmHdaLuUtzaXcoFzgbly3BK7-pSqXtpI2SMZ2ZOYrNpUfuZBnnrGQ",
       "status": "redirect"
     },
     "https://maps.nls.uk/geo/find/": {
@@ -257,69 +253,9 @@
       "destination": "https://archai.io/historichabitats",
       "status": "redirect"
     },
-    "https://www.bgs.ac.uk/datasets/bgs-geology-10k/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
     "https://www.bgs.ac.uk/datasets/bgs-geology-50k-digmapgb/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/datasets/bgs-geology-625k/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/datasets/bgs-geoscour-open/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/datasets/bgs-geoscour-premium/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/datasets/geosure/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/datasets/radon-data-indicative-atlas-of-radon/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/datasets/radon-data-radon-potential-dataset/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/download/bgs-geology-625k-bedrock/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/download/bgs-geoscour-open-2/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/download/bgs-geoscour-user-guide/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/download/bgs-geosure-5km-hex-grids-information-note/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/download/geosure_user_guide/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/download/ogc-geopackage-bgs-geosure-5-km-hex-grid/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/geological-data/contact-the-digital-team/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
-    "https://www.bgs.ac.uk/technologies/web-services/web-feature-services-wfs/": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
+      "destination": "https://www.bgs.ac.uk/datasets/bgs-geology-50k/",
+      "status": "redirect"
     },
     "https://www.forestresearch.gov.uk/tools-and-resources/fthr/trees-outside-woodland-map/": {
       "destination": "https://www.forestresearch.gov.uk/tools-and-resources/fthr/trees-outside-woodland-tow-projects/trees-outside-woodland-map/",
@@ -369,21 +305,9 @@
       "reason": "HTTP 403",
       "status": "unverified"
     },
-    "https://www.ukso.org/static-maps/uk-topsoil-geochemistry.html": {
-      "reason": "<urlopen error timed out>",
-      "status": "unverified"
-    },
     "https://www1.getmapping.com/Webshop/Web/Business/Getplanning.aspx": {
       "destination": "https://www2.getmapping.com/Webshop/Web/Business/Getplanning.aspx",
       "status": "redirect"
-    },
-    "https://zmapping.com/quote/": {
-      "reason": "HTTP 401",
-      "status": "unverified"
-    },
-    "https://zmapping.com/uk-3d-models/": {
-      "reason": "HTTP 401",
-      "status": "unverified"
     }
   }
 }
