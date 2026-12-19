@@ -13,6 +13,10 @@ defaults:
       layout: default
   # Keep navigation labels and summaries outside the synced Catalist Markdown.
   - scope:
+      path: "catalist/3D.md"
+    values:
+      summary: "3D representations of buildings and urban landscapes for visualisation, modelling and spatial analysis."
+  - scope:
       path: "catalist/index.md"
     values:
       nav_title: "Catalist (data directory)"
@@ -22,7 +26,7 @@ defaults:
     values:
       summary: "Address records, UPRNs, postcodes, and property lookup datasets."
   - scope:
-      path: "catalist/Administrative Boundaries.md"
+      path: "catalist/Boundaries.md"
     values:
       summary: "Administrative and statistical boundaries, built-up areas, and boundary lines."
   - scope:
@@ -76,7 +80,7 @@ defaults:
   - scope:
       path: "catalist/Soil.md"
     values:
-      summary: "Soil information and nutrient-neutrality catchments for land-use analysis."
+      summary: "Geological characteristics, soil properties, and environmental hazards."
   - scope:
       path: "catalist/Vegetation.md"
     values:

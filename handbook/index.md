@@ -19,14 +19,14 @@ Practical guidance for founders: finding and using data, choosing your foundatio
 | Resource                  | Purpose                                          | Link                                                                                                             |
 | :------------------------ | :----------------------------------------------- | :--------------------------------------------------------------------------------------------------------------- |
 | **Tech clinics**          | 30-min 1:1 with Geovation developers             | [Book a clinic](https://outlook.office.com/book/TechClinics@OrdnanceSurvey.onmicrosoft.com/?ismsaljsauthenabled) |
-| **Ellipsis Drive**        | Sample OS data & HMLR boundary parcels           | [Ellipsis Drive](https://ellipsis-drive.com/)                                                                    |
+| **Ellipsis Drive**        | Sample OS data & HMLR boundary parcels (contact tech team) | [Ellipsis Drive](https://ellipsis-drive.com/)                                                                    |
 | **OS Data Hub**           | Portal for OS open and premium data APIs         | [osdatahub.os.uk](https://osdatahub.os.uk/)                                                                      |
 | **OS documentation**      | Official technical documentation                 | [docs.os.uk/welcome](https://docs.os.uk/welcome)                                                                 |
 | **OS NGD**                | National Geographic Database specifications      | [docs.os.uk/osngd](https://docs.os.uk/osngd)                                                                     |
 | **OS NGD data viewer**    | Map viewer for NGD layers & schemas              | [ArcGIS NGD viewer](https://experience.arcgis.com/experience/88055eb5644e4d7aac88479c3f3e0a42/)                  |
 | **More than maps**        | Essential geospatial tech and data guides        | [docs.os.uk/more-than-maps](https://docs.os.uk/more-than-maps)                                                   |
 | **HM Land Registry**      | Land Registry data portal                        | [use-land-property-data.service.gov.uk](https://use-land-property-data.service.gov.uk/)                          |
-| **Earth Observation Hub** | Satellite imagery and APIs (NERC & SAC)          | [eodatahub.org.uk](https://eodatahub.org.uk/)                                                                    |
+| **Earth Observation Data Hub** | Satellite imagery and APIs (NERC & SAC)          | [eodatahub.org.uk](https://eodatahub.org.uk/)                                                                    |
 | **National Data Library** | Government data portal including Defra registers | [data.gov.uk](https://www.data.gov.uk/)                                                                          |
 | **Code examples labs**    | Sample scripts for OS NGD and spatial APIs       | [Geovation GitHub](https://github.com/Geovation/code_examples_labs)                                              |
 | **Catalist**              | Directory of 100+ geospatial & property datasets | [Catalist directory]({{ site.baseurl }}/catalist/)                                                               |
