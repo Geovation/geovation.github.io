@@ -9,7 +9,9 @@ The developer and data portal created by the [Geovation](https://geovation.uk/) 
 - `index.md` — Portal home with quick links and overview.
 - `catalist/` — Dataset directory synced from [Geovation/catalist](https://github.com/Geovation/catalist).
 - `handbook/` — Startup tech handbook passed to every cohort.
-- `tech-team/` — How startups work with the Tech Team, clinics, POCs, and team members.
+- `working-with-tech-team/` — How startups work with the Tech Team, clinics, POCs, and team members.
+- `tech-team/` — Public tech team onboarding, coding standards, and guidance for the Cayman project theme.
+- `assets/project-theme/` — Copyable Cayman stylesheet for individual project sites.
 - `partner-data/` — Hub for partner datasets and platforms:
   - `os-data/` — Ordnance Survey NGD, APIs, More than Maps, and Ellipsis Drive.
   - `hmlr-data/` — HM Land Registry National Polygon Service, Price Paid Data, and UPRN spine.

@@ -119,4 +119,4 @@ curl -fsSG 'https://api.os.uk/features/ngd/ofa/v1/collections/bld-fts-buildingpa
 
 ## Need help integrating OS data?
 
-Have questions on OS NGD queries or API integration? [Book a 30-minute tech clinic]({{ site.baseurl }}/tech-team/) with us.
+Have questions on OS NGD queries or API integration? [Book a 30-minute tech clinic]({{ site.baseurl }}/working-with-tech-team/) with us.

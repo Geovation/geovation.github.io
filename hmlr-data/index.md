@@ -113,4 +113,4 @@ flowchart LR
 
 The UPRN lookup joins to Price Paid Data using the **transaction unique identifier**, not the title number. It covers new monthly records published from 28 August 2026, not previously published datasets; some transactions have no UPRN and a transaction can have more than one. Older or unmatched records may need address matching, which can be uncertain. See the [lookup technical specification](https://www.gov.uk/government/statistical-data-sets/technical-specification-transaction-unique-identifier-and-uprn-look-up-table-dataset) for limitations.
 
-Need advice on property data schemas? [Book a 30-minute tech clinic]({{ site.baseurl }}/tech-team/).
+Need advice on property data schemas? [Book a 30-minute tech clinic]({{ site.baseurl }}/working-with-tech-team/).

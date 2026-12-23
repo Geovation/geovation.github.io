@@ -64,4 +64,4 @@ Be clear about what is real and what is simulated. A prototype that answers one 
 
 A short workshop can bring a team together: share the evidence, map one user journey, identify the most consequential unknowns, and agree on one experiment. Label guesses as assumptions rather than treating them as research findings.
 
-Bring the question, evidence, and proposed experiment to a [tech clinic]({{ site.baseurl }}/tech-team/) if you would like to explore the technical side with us.
+Bring the question, evidence, and proposed experiment to a [tech clinic]({{ site.baseurl }}/working-with-tech-team/) if you would like to explore the technical side with us.

@@ -57,4 +57,4 @@ For a small selection of features rather than a whole extract, use [Overpass Tur
 
 ## Need help with data prep?
 
-Stuck converting awkward formats or designing a data pipeline into PostGIS? [Book a 30-minute tech clinic]({{ site.baseurl }}/tech-team/) with us.
+Stuck converting awkward formats or designing a data pipeline into PostGIS? [Book a 30-minute tech clinic]({{ site.baseurl }}/working-with-tech-team/) with us.

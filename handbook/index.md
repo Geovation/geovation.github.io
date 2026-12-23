@@ -34,7 +34,7 @@ Practical guidance for founders: finding and using data, choosing your foundatio
 
 ## 1. Working with the tech team
 
-For tech clinics, collaborative projects, and what to expect when sharing your ideas with us, see [working with the tech team]({{ site.baseurl }}/tech-team/).
+For tech clinics, collaborative projects, and what to expect when sharing your ideas with us, see [working with the tech team]({{ site.baseurl }}/working-with-tech-team/).
 
 Before building, use [testing your startup idea]({{ site.baseurl }}/testing-your-idea/) to identify a customer need, challenge assumptions, and choose a focused experiment.
 

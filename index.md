@@ -20,7 +20,7 @@ We help founders build products on location, land, environmental, and property d
 4. **Independent advice**: We don't sell software or push vendor partnerships. We help you choose the simplest, most sustainable stack for your product.
 
 [Book a tech clinic](https://outlook.office.com/book/TechClinics@OrdnanceSurvey.onmicrosoft.com/?ismsaljsauthenabled){: .btn .btn-primary .mr-2 }
-[Working with the tech team]({{ site.baseurl }}/tech-team/){: .btn }
+[Working with the tech team]({{ site.baseurl }}/working-with-tech-team/){: .btn }
 
 {% include portal_grid.html %}
 
