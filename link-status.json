@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T10:39:25.297271+00:00",
+  "checked_at": "2026-12-23T10:41:42.567452+00:00",
   "links": {
     "https://admin.getaddress.io/account/sign-up": {
       "reason": "HTTP 403",
@@ -12,10 +12,6 @@
     "https://cadentgas.opendatasoft.com/api/explore/v2.1/console": {
       "destination": "https://cadentgas.opendatasoft.com/api-console/explore/v2.1/",
       "status": "redirect"
-    },
-    "https://cadentgas.opendatasoft.com/explore/dataset/gas-pipe-infrastructure-gpi_open/information/": {
-      "reason": "The read operation timed out",
-      "status": "unverified"
     },
     "https://commonslibrary.parliament.uk/census-data-how-do-constituencies-with-different-demographics-vote/": {
       "reason": "HTTP 403",
@@ -145,8 +141,12 @@
       "destination": "https://download.geofabrik.de/europe/united-kingdom/index.html",
       "status": "redirect"
     },
+    "https://geoportal.statistics.gov.uk/": {
+      "reason": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "status": "unverified"
+    },
     "https://get-energy-performance-data.communities.gov.uk/type-of-properties": {
-      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiYzc0YTk4MTExYWFjODhmYjBkMDViNDhkM2RjMjEzNjIiLCJub25jZSI6ImM2OTRlM2UzZjE4YTVmYjY2NWMwMDlhMWIwNzRjYTAzIiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.mugRGmrlrtUUSpQ5SeSuo6MJXRE4Rj2mjhiokXjtKUoCJYyIp022BQuUEVsbHGxznjVAzDGCl-3yDeuwCdJavib4DffNHHvTA8-TdBt48Aru0QZHYOD13unA_ThtD9TD8UTt6wkrbMZzCNsPZ8HEA0FwmkVtDiWyNxIeP5TSVcsvKDqmp0Nc5FFfLCZb0nO7aFubrn1CQMlXh4wE8ruOgVPe1nyji20jaFEtonqk4dolbZv7cb7TIUOX2Wlizg4lhaUc4mXr_He_hXcLjH_m7N9xeA7W77a3QDVkbZlRQ-psv2DLhuwBrjS8-YpYmKtb7KU-rjchCG46cVIN1G_TMQ",
+      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiZDM4ZjFjZjViZGY1ZDVlZmM0MmI5MmYzZDM5YzgzZTUiLCJub25jZSI6IjgwYTNiN2NlMDM1YzE2ZTczMTk3ZTg3YTY1ODVjNWZmIiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.smr4V3RZv4G1XFnFYJGQZdmBjs0UOQCsrDajbypCuPMGetYiYrE3MmaWxoWmlIA0B6muToCyX706FLNJIhSC1VokiChOdm2YtiizNSKMhU8SbnydwNNmuJwY83rICNEwlWjDv8e4V9o_O6kbrds95FINuGBdu-N7E-fBNNAsGCOgkIFOQq8IwmZKy_JhdY34_6YmH-xAdiUBa29sjJdBYrCkZWXd3pvJYjS5G_KLSNMCxpPchOj-_c5hs9GVJXdwWHz24yz5fq8fyzFP6G57FXIQFkGHusjBVVxIe1YcaAe-u1T5D5TFBIlQ3l-K9NfZ6MmusvUzVq49m0EzhGC6Qw",
       "status": "redirect"
     },
     "https://maps.nls.uk/geo/find/": {
