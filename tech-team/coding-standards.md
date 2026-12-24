@@ -104,7 +104,7 @@ There is no single coding standard for every language or team. Prefer a project'
 
 - Choose the simplest approach that meets user needs.
 - Consider accessibility, privacy, security, and the people who will operate and maintain the service from the start.
-- Follow secure by design principles (OS security people are keen on saying this and they're right)
+- Follow secure-by-design principles, with security considered throughout build and operation.
 - Validate inputs, handle errors explicitly, and always avoid logging secrets or personal information.
 - Document assumptions, data provenance, licences, and important decisions where future contributors can find them.
 

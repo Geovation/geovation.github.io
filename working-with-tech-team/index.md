@@ -1,6 +1,6 @@
 ---
 title: Working with the tech team
-portal_summary: "Find out how to work with the tech team, book a clinic, and get support from the Geovation community."
+portal_summary: "Work with the tech team securely, book a clinic, and get support from the Geovation community."
 nav_order: 4
 has_children: false
 published: true
@@ -52,7 +52,7 @@ Beyond one-off clinics, we work with cohort startups on short, focused proofs of
 
 These are collaborative experiments to tackle an innovative technical question—like joining unexpected datasets, testing new spatial APIs, or prototyping a tricky data pipeline. We can use our [example workflows]({{ site.baseurl }}/patterns/) as practical starting points.
 
-Start with a question and an outcome you can observe, then choose the smallest useful experiment. Our guide to [testing your startup idea]({{ site.baseurl }}/testing-your-idea/) covers customer research, prototypes, and deciding what to test.
+Start with a question and an outcome you can observe, then choose the smallest useful experiment. Apply security and assurance principles from the first build, including secure-by-design decisions, secure development practices, and secure operation. Our guide to [testing your startup idea]({{ site.baseurl }}/testing-your-idea/) covers customer research, prototypes, and deciding what to test.
 
 Working together gives you a working prototype with less risk, and gives us real-world insight into where location data tools need to evolve. If you have an idea for a POC, bring it to a clinic.
 

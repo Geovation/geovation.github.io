@@ -58,7 +58,7 @@ Choose the lightest method that can answer the question:
 - **Usability**: Try paper sketches or a clickable prototype with representative users.
 - **Technical feasibility**: Build a narrow proof of concept with appropriate sample data.
 
-Be clear about what is real and what is simulated. A prototype that answers one question is not automatically ready for real customer data or production use; review security, accessibility, reliability, and [data licensing]({{ site.baseurl }}/licensing/) before progressing.
+Be clear about what is real and what is simulated. A prototype that answers one question is not automatically ready for real customer data or production use. Consider security, assurance, accessibility, reliability, and [data licensing]({{ site.baseurl }}/licensing/) from the start rather than retrospectively. Document secure-by-design decisions and what remains to be assured before progressing.
 
 ## Plan the next step together
 

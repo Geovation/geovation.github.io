@@ -8,7 +8,7 @@ published: true
 
 # Startup tech handbook
 
-Practical guidance for founders: finding and using data, choosing your foundations, and building and maintaining your product.
+Practical guidance for founders: finding and using data, choosing your foundations, and building, securing, and maintaining your product.
 
 {: .note }
 
