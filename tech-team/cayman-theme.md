@@ -35,6 +35,48 @@ Use this stylesheet to give a project's [GitHub Pages Cayman theme](https://gith
 
 The stylesheet is copied into each project, not loaded from this site at runtime. To update a project later, copy a newer version and review its changes. The font stack uses Lato when available and system fonts otherwise.
 
+## Per-page descriptions
+
+Cayman supports `description` in page front matter, but the site description is only used when a page does not provide one. Add a short, specific description to each page:
+
+```yaml
+---
+title: Address search
+description: Search for addresses and retrieve their UPRNs.
+---
+```
+
+The page description should describe the page, not repeat the project name. Keep it to one sentence.
+
+## Project page menu
+
+For a standard project menu, copy [cayman-default.html]({{ site.baseurl }}/assets/project-theme/cayman-default.html) into `_layouts/default.html` and [geovation-page-menu.html]({{ site.baseurl }}/assets/project-theme/geovation-page-menu.html) into `_includes/geovation-page-menu.html`.
+
+Add navigation metadata to each page:
+
+```yaml
+---
+title: Address search
+nav_title: Addresses
+nav_order: 2
+published: true
+description: Search for addresses and retrieve their UPRNs.
+---
+```
+
+`nav_title` is optional and provides a shorter menu label. `nav_order` controls menu order. Set `nav_exclude: true` for a page that should not appear in the menu.
+
+## Mermaid diagrams
+
+Add Mermaid to `_includes/head-custom.html` and copy [geovation-mermaid.js]({{ site.baseurl }}/assets/project-theme/geovation-mermaid.js) into `assets/js/geovation-mermaid.js`:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script src="{{ '/assets/js/geovation-mermaid.js' | relative_url }}"></script>
+```
+
+Then write diagrams as normal fenced `mermaid` blocks. The shared stylesheet gives the rendered diagram an integrated light panel and a matching Geovation palette.
+
 ## Writing pages
 
 Use ordinary Markdown.

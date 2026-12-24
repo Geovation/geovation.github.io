@@ -33,10 +33,19 @@ textarea:focus-visible,
   outline-offset: 2px;
 }
 
+.btn {
+  border: 1px solid #d6b96a;
+  box-shadow: none;
+
+  &:hover {
+    border-color: #b89a51;
+  }
+}
+
 .page-header {
   color: $geovation-heading;
-  background: #fff7e7;
-  border-bottom: 4px solid $geovation-gold;
+  background: linear-gradient(135deg, #ffffff 0%, #fffaf0 68%, #fff1c7 100%);
+  border-bottom: 1px solid #e5d9bc;
 }
 
 .project-name {
@@ -51,14 +60,37 @@ textarea:focus-visible,
 .page-header .btn {
   color: $geovation-heading;
   background: $geovation-gold;
-  border-color: $geovation-heading;
+  border: 1px solid rgba(145, 64, 14, 0.28);
+  box-shadow: none;
   font-weight: 700;
   text-decoration: none;
 
   &:hover {
     color: $geovation-heading;
     background: #ffc857;
-    border-color: $geovation-heading;
+    border-color: rgba(145, 64, 14, 0.45);
+  }
+}
+
+.geovation-project-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.1rem;
+  margin: 1.25rem auto 0;
+  max-width: 64rem;
+}
+
+.geovation-project-nav a {
+  color: $geovation-text;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+
+  &:hover,
+  &[aria-current="page"] {
+    border-bottom-color: $geovation-gold;
   }
 }
 
@@ -138,5 +170,24 @@ textarea:focus-visible,
 
   hr {
     background: $geovation-border;
+  }
+
+  .mermaid,
+  pre.language-mermaid,
+  code.language-mermaid,
+  div:has(> svg[id^="mermaid-"]) {
+    display: block;
+    max-width: 100%;
+    margin: 1.5rem auto;
+    padding: 1.25rem;
+    overflow-x: auto;
+    background: #fffaf0;
+    border: 1px solid $geovation-border;
+    border-radius: 6px;
+  }
+
+  .mermaid svg {
+    max-width: 100%;
+    height: auto;
   }
 }

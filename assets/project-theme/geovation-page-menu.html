@@ -1,0 +1,10 @@
+<nav class="geovation-project-nav" aria-label="Project pages">
+  {% assign menu_pages = site.pages | where_exp: "item", "item.title != nil" | sort: "nav_order" %}
+  {% for menu_page in menu_pages %}
+    {% unless menu_page.nav_exclude or menu_page.published == false or menu_page.url == "/assets/css/style.css" %}
+      <a href="{{ menu_page.url | relative_url }}"{% if menu_page.url == page.url %} aria-current="page"{% endif %}>
+        {{ menu_page.nav_title | default: menu_page.title }}
+      </a>
+    {% endunless %}
+  {% endfor %}
+</nav>
