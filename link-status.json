@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T10:49:37.312645+00:00",
+  "checked_at": "2026-12-25T10:58:25.729174+00:00",
   "links": {
     "https://admin.getaddress.io/account/sign-up": {
       "reason": "HTTP 403",
@@ -12,10 +12,6 @@
     "https://cadentgas.opendatasoft.com/api/explore/v2.1/console": {
       "destination": "https://cadentgas.opendatasoft.com/api-console/explore/v2.1/",
       "status": "redirect"
-    },
-    "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=analysis_ready_data": {
-      "reason": "The read operation timed out",
-      "status": "unverified"
     },
     "https://commonslibrary.parliament.uk/census-data-how-do-constituencies-with-different-demographics-vote/": {
       "reason": "HTTP 403",
@@ -53,13 +49,17 @@
       "destination": "https://www.data.gov.uk/",
       "status": "redirect"
     },
+    "https://dataspace.copernicus.eu/news/2023-9-28-accessing-sentinel-mission-data-new-copernicus-data-space-ecosystem-apis": {
+      "reason": "[Errno 104] Connection reset by peer",
+      "status": "unverified"
+    },
     "https://design.planning.data.gov.uk/planning-consideration/brownfield-land": {
       "destination": "https://design.planning.data.gov.uk/consideration/brownfield-land",
       "status": "redirect"
     },
     "https://developer.x.com/en/portal/dashboard": {
-      "reason": "HTTP 403",
-      "status": "unverified"
+      "destination": "https://x.com/login?redirect_after_login=https%3A%2F%2Fdeveloper.x.com%2Fen%2Fportal%2Fdashboard",
+      "status": "redirect"
     },
     "https://digital.nhs.uk/data-and-information/publications/ci-hub/summary-hospital-level-mortality-indicator-shmi": {
       "reason": "HTTP 403",
@@ -150,15 +150,11 @@
       "status": "redirect"
     },
     "https://download.geofabrik.de/europe/united-kingdom.html": {
-      "destination": "https://download.geofabrik.de/europe/united-kingdom/index.html",
-      "status": "redirect"
-    },
-    "https://environment.data.gov.uk/geoservices/datasets/e417a184-9ec0-4664-a257-d2f123571574/ogc/features/v1/openapi": {
-      "reason": "The read operation timed out",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>",
       "status": "unverified"
     },
     "https://get-energy-performance-data.communities.gov.uk/type-of-properties": {
-      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiNTFjOTU2NzU4NjU4YzRiNjBjMWMyNDA1NTlhYmNkNWIiLCJub25jZSI6ImYxNGQ3ZjQ5OTUzMmIzODYxZDk2MTE2ZmZhNTYwNmVkIiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.U89pwVKbLK6F0yJ7w4LeopQzIBWCtfxhN12ghywPMHU-fbcHjh8O9x0R4JtH5IpGpsIU7rlD9Kuxhmie9MpVO3XRDtPTKV_dDzuWzKQsT0HLBZ94kqo3-IUkqeX6DUIiyoFAexanRqfqfqR9mQ0puas_CLXjQ26shnxDzcN1z9l6FFP3ZrT5t8PiYTKhn7eLcbxFqPHgkUe15m_bjBSe9UkE0539CMXvoFd59d7f0WGS5WKrQlAY64d6sNwKsLttD31JkaftqnMHYnrPfldbMTTe9uNnVtUXKom6x4eGWm6G2jeC6_eLsh_dxt70_uAGAr5hncoYhElswU_ZTnVyKQ",
+      "destination": "https://oidc.account.gov.uk/authorize?client_id=H_F1fKr2H20kQ6TJhgz5k3-KzTc&scope=openid+email&response_type=code&request=eyJraWQiOiIyMmMyNmE3Ni00ZTExLWQwNDAtYmMxZi04MzIxOGFkYjIyM2MiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL29pZGMuYWNjb3VudC5nb3YudWsvYXV0aG9yaXplIiwiaXNzIjoiSF9GMWZLcjJIMjBrUTZUSmhnejVrMy1LelRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJjbGllbnRfaWQiOiJIX0YxZktyMkgyMGtRNlRKaGd6NWszLUt6VGMiLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2dldC1lbmVyZ3ktcGVyZm9ybWFuY2UtZGF0YS5jb21tdW5pdGllcy5nb3YudWsvbG9naW4vY2FsbGJhY2siLCJzY29wZSI6Im9wZW5pZCBlbWFpbCIsInN0YXRlIjoiNTNkNjhmMDQwNzVkNDM1ODcwZWFlYjgxY2U4ODMwNTQiLCJub25jZSI6IjQwYzNjYTIxNmM0NTM5ZjVjNTI0ZTgyNGRkOTUyYWExIiwidnRyIjoiW1wiQ2wuQ21cIl0iLCJ1aV9sb2NhbGVzIjoiZW4ifQ.W4QISOtTkKGp-foCm7ULyBCLEa6UlsV-xAf7dAKSGRVisrwTG7TPpFaMQ9ifsQLy1iJwmHhAuxsnV2R4QiasMI8cAU36-OMJ7S9CLXxQZHGAE-6fK3ZL2Lr3bmgtT3R-bzXAvdaKYyGnXrfipG57x2Bb0dKMKmZ--suKggte4fAfzq_V7OTqhSHjMRQgVX3RsyfQacNOoPlfM1_ZEBqe2HK3IfhAVSiqNPfg6CYdp3L6my1W4I84_r2UNPpl_nyUL-hhIqvtaRugoTzrawxvK8Q4NU2yTNIzkUEvwC1bj5j49ag4L_VUr6pg-BCj6F548kqYlVyFuzDen_xAw-PsKQ",
       "status": "redirect"
     },
     "https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/": {
@@ -356,6 +352,14 @@
     "https://www1.getmapping.com/Webshop/Web/Business/Getplanning.aspx": {
       "destination": "https://www2.getmapping.com/Webshop/Web/Business/Getplanning.aspx",
       "status": "redirect"
+    },
+    "https://zmapping.com/quote/": {
+      "reason": "HTTP 401",
+      "status": "unverified"
+    },
+    "https://zmapping.com/uk-3d-models/": {
+      "reason": "HTTP 401",
+      "status": "unverified"
     }
   }
 }
